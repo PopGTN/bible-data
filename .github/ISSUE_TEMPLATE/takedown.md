@@ -7,11 +7,14 @@ labels: takedown
 
 Thank you for contacting us. We remove content promptly once a request is confirmed.
 
+> **This issue is public.** If you'd rather not post your details here, email
+> **contact@joshuamc.ca** instead, with the same information.
+
 **Content** (book title and hymn numbers, translation name, or repository address):
 
 **The work you hold rights in, and your relationship to it** (author, publisher, agent):
 
-**How we can contact you privately** (email):
+**How we can contact you privately** (please don't post private details here; email contact@joshuamc.ca if you prefer):
 
 **Statement:** I believe in good faith that the use of this content is not authorized by the rights holder, its agent, or the law, and the information above is accurate.
 

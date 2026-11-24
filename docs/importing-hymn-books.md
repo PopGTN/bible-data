@@ -79,4 +79,5 @@ importing, check those two things in your file.
 Only import books you're allowed to use. Imported files stay on your device,
 but the app shows and copies whatever is in them, so make sure the copyright
 line in the file is correct. See Settings → **Legal & takedown requests** in
-the app.
+the app. Rights holders can reach us at
+[contact@joshuamc.ca](mailto:contact@joshuamc.ca).

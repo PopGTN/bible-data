@@ -91,7 +91,8 @@ needed, per song.
   it from its repository screen. File formats are defined in `schemas/`.
 - Full hymn texts are **not** stored in this public repo. The working files in
   `hymnbooks/` are local only and must stay untracked.
-- Takedown requests use the issue template in `.github/ISSUE_TEMPLATE/`.
+- Takedown requests: email contact@joshuamc.ca (private) or the issue
+  template in `.github/ISSUE_TEMPLATE/` (public).
 
 ## Current Production Catalog
 

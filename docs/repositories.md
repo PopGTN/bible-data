@@ -225,7 +225,13 @@ review or distribute its content.
 ### Reporting a problem with the official repository
 
 If you hold the rights to content shipped with the app or listed in the
-official repository, open a
-[takedown request](https://github.com/PopGTN/bible-data/issues/new?template=takedown.md).
+official repository, contact us either way:
+
+- **Email** [contact@joshuamc.ca](mailto:contact@joshuamc.ca?subject=Takedown%20request)
+  (private), or
+- **[open a takedown request on GitHub](https://github.com/PopGTN/bible-data/issues/new?template=takedown.md)**
+  (public: anyone can read it).
+
+In the app, Settings → Legal & takedown requests offers both.
 For a book from someone else's repository, use "Report a copyright concern"
 on that book's About page in the app, which contacts that repository's owner.
