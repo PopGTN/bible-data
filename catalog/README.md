@@ -13,6 +13,10 @@ This folder contains machine-readable catalogs for the Basic Bible App.
   A holding area for translations or hymnbooks that still need rights review.
 - `translations.json`
   Backward-compatible alias of the production Bible catalog.
+- `production/verse-of-the-day.json`
+  The Verse of the Day list (one reference per calendar date) the app downloads
+  so the list can change without an app update. Format and how to update it:
+  `../docs/verse-of-the-day.md`; schema: `../schemas/verse-of-the-day-v1.schema.json`.
 - `production/hymnals.json`
   The official hymnal repository index (`"format": "basic-bible-repo"`).
   Format and how to publish other repositories: `../docs/repositories.md`;
