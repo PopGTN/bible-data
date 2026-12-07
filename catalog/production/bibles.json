@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-04-14T00:00:00Z",
+  "updatedAt": "2026-12-06T00:00:00Z",
   "catalogType": "production",
   "translations": [
     {
@@ -25,17 +25,17 @@
           "format": "sqlite",
           "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/English/kjv/kjv.sqlite",
           "fileName": "kjv.sqlite",
-          "parserVersion": 4,
-          "schemaVersion": 1,
-          "sizeBytes": 50307072,
-          "sha256": "49ab85c81b680fe354cb5eb7e21513db68ddb0a20c3c370ff34ee93e4dbcbc83",
-          "isPreferred": true
+          "parserVersion": 6,
+          "sizeBytes": 50249728,
+          "sha256": "9a7c215e8d1adf5b16ab323419107aeb77ce174ea0182e924186e55c3f2776eb",
+          "isPreferred": true,
+          "schemaVersion": 1
         },
         {
           "format": "usfx",
           "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/English/kjv/eng-kjv2006_usfx.xml",
           "fileName": "eng-kjv2006_usfx.xml",
-          "parserVersion": 4,
+          "parserVersion": 6,
           "sizeBytes": 12180470,
           "sha256": "e2c45a1f6afbdc3463fd7aa51fcb138e79a4e60f9132884d3b9b9fb22012f4d8",
           "isPreferred": false
@@ -47,7 +47,7 @@
       "name": "American Standard Version",
       "language": "en",
       "languageName": "English",
-      "description": "ASV with OSIS source artifacts from public-domain source material.",
+      "description": "American Standard Version (1901) from the eBible.org USFX edition.",
       "enabled": true,
       "bundledByDefault": false,
       "displayOrder": 20,
@@ -56,10 +56,19 @@
       "allowBundling": true,
       "license": "Public Domain",
       "licenseUrl": "https://ebible.org/publicdomain.htm",
-      "copyrightNotice": "The OSIS header states: 'We believe that this Bible is found in the Public Domain.'",
+      "copyrightNotice": "eBible.org metadata: \"The American Standard Version of the Holy Bible is in the Public Domain. Copy freely.\"",
       "officialSourceUrl": "https://ebible.org/Scriptures/",
       "licenseNotesPath": "licenses/bibles/asv.md",
       "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/English/asv/eng-asv_usfx.xml",
+          "fileName": "eng-asv_usfx.xml",
+          "parserVersion": 6,
+          "sizeBytes": 17675119,
+          "sha256": "31ba1861a6a9de52b8a862d675e21e4ec4e7bc74a75c5e61ec62f95612645633",
+          "isPreferred": true
+        },
         {
           "format": "osis",
           "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/English/asv/asv_osis.xml",
@@ -67,7 +76,7 @@
           "parserVersion": 4,
           "sizeBytes": 5529431,
           "sha256": "eba71f7e5f359eb45477f46094a904fc43ca1d826d44dd80ac3d7e7639fb7715",
-          "isPreferred": true
+          "isPreferred": false
         }
       ]
     },
@@ -107,6 +116,3196 @@
           "sizeBytes": 6210746,
           "sha256": "5ffa2626f170a109a4a96afc90775c06f0821cb4ba81ed34e63663e085708d68",
           "isPreferred": false
+        }
+      ]
+    },
+    {
+      "id": "eng-Brenton",
+      "sourceId": "eng-Brenton",
+      "name": "Brenton English Septuagint",
+      "language": "en",
+      "languageName": "English",
+      "description": "Translation of the Greek Septuagint into English by Sir Lancelot Charles Lee Brenton",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 100,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=eng-Brenton",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/eng-Brenton_usfx.zip",
+          "fileName": "eng-Brenton_usfx.zip",
+          "sizeBytes": 1528778,
+          "sha256": "428fbd0e8dcbe5f93b547baef2e75bbbfd32095d158f473e9a3b473e40ae6eb8",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "eng-kjv",
+      "sourceId": "eng-kjv",
+      "name": "King James Version + Apocrypha",
+      "language": "en",
+      "languageName": "English",
+      "description": "The King James Version or Authorized Version of the Holy Bible, using the standardized text of 1769, with Apocrypha/Deuterocanon",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 110,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Letters patent issued by King James with no expiration date means that to print this translation in the United Kingdom or import printed copies into the UK, you need permission. Currently, the Cambridge University Press, the Oxford University Press, and Collins have the exclusive right to print this Bible translation in the UK. This royal decree has no effect outside of the UK, where…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=eng-kjv",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/eng-kjv_usfx.zip",
+          "fileName": "eng-kjv_usfx.zip",
+          "sizeBytes": 2825185,
+          "sha256": "0f0df18d7fe9f6f9c27c5028b8af656971941fa8d34a5473830c5d2c40df6fdd",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "eng-lxx2012",
+      "sourceId": "eng-lxx2012",
+      "name": "LXX2012 U. S. English",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Septuagint with Apocrypha, translated from Greek to English by Sir Lancelot C. L. Brenton and published in 1885, with some language updates (American English)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 120,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Sir Lancelot C. L. Brenton's translation of the Septuagint is in the Public Domain. The spelling and word form updates made by Michael Paul Johnson are also dedicated to the Public Domain. Note that this is a translation of God's Word and should be treated with that respect, as God Himself cares what you do with it.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=eng-lxx2012",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/eng-lxx2012_usfx.zip",
+          "fileName": "eng-lxx2012_usfx.zip",
+          "sizeBytes": 1478648,
+          "sha256": "406ef07042407ee1f1d7d9cb2dea89095a8cd4ff18280924fadd571d07ce9532",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "eng-rv",
+      "sourceId": "eng-rv",
+      "name": "Revised Version",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Revised Version of the Holy Bible (1895) with Apocrypha",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 130,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This work is in the Public Domain. You may copy and use it freely.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=eng-rv",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/eng-rv_usfx.zip",
+          "fileName": "eng-rv_usfx.zip",
+          "sizeBytes": 3189108,
+          "sha256": "370827d39babaa5d4fa89ce5782238bed0f3061458dd037ba5db0ab7128379a2",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "eng-uk-lxx2012",
+      "sourceId": "eng-uk-lxx2012",
+      "name": "British English Septuagint 2012",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Septuagint with Apocrypha, translated from Greek to English by Sir Lancelot C. L. Brenton and published in 1885, with some language updates (British/International English)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 140,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Sir Lancelot C. L. Brenton's translation of the Septuagint is in the Public Domain. The spelling and word form updates made by Michael Paul Johnson are also dedicated to the Public Domain. Note that this is a translation of God's Word and should be treated with that respect, as God Himself cares what you do with it.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=eng-uk-lxx2012",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/eng-uk-lxx2012_usfx.zip",
+          "fileName": "eng-uk-lxx2012_usfx.zip",
+          "sizeBytes": 1516129,
+          "sha256": "aa65a4c9c3e4b3c8a3dd52cd1364f90d70fd7af87c7ec0eb8058cf58e38ea4ff",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "eng-web-c",
+      "sourceId": "eng-web-c",
+      "name": "World English Bible (Catholic)",
+      "language": "en",
+      "languageName": "English",
+      "description": "The World English Bible with Catholic Book Order. This is a subset of the World English Bible Updated edition. Esther and Daniel include the sections translated from the Greek Septuagint that are not in the traditional Hebrew text. All other books are the same as in the World English Bible Updated edition.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 150,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain The World English Bible is in the Public Domain. You may copy it freely. \"World English Bible\" is a trademark that may only be used to refer to faithful copies of the text of the World English Bible as distributed from http://eBible.org. This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access l…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=eng-web-c",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/eng-web-c_usfx.zip",
+          "fileName": "eng-web-c_usfx.zip",
+          "sizeBytes": 3316756,
+          "sha256": "f0150379d4e9981624b07fa3d74ea510407baa645c1b3ee5b7556f9d1824259c",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "eng-webbe",
+      "sourceId": "eng-webbe",
+      "name": "World English Bible British Edition with Deuterocanon",
+      "language": "en",
+      "languageName": "English",
+      "description": "The World English Bible British Edition is a Public Domain translation of the Holy Bible into contemporary British/International English. Includes Apocrypha/Deuterocanon.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 160,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain The World English Bible is in the Public Domain. You may copy it freely. \"World English Bible\" is a trademark that may only be used to refer to faithful copies of the text of the World English Bible as distributed from https://eBible.org. This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access …",
+      "officialSourceUrl": "https://ebible.org/details.php?id=eng-webbe",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/eng-webbe_usfx.zip",
+          "fileName": "eng-webbe_usfx.zip",
+          "sizeBytes": 3375136,
+          "sha256": "22c9d4cb770e29ac6ba033a29ed30308c95cb8577f2602fee416f9e31570b41a",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engBBE",
+      "sourceId": "engBBE",
+      "name": "Bible in Basic English",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Bible in Basic English",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 170,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain The Bible In Basic English was printed in 1965 by Cambridge Press in England. Published without any copyright notice and distributed in America, this work fell immediately and irretrievably into the Public Domain in the United States according to the UCC convention of that time. A call to Cambridge prior to placing this work in etext resulted in an admission of this fact.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engBBE",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engBBE_usfx.zip",
+          "fileName": "engBBE_usfx.zip",
+          "sizeBytes": 2844522,
+          "sha256": "db28e96d49b31f8d9c78fb492d3a36d83c72d0305276ad9092d73770ba1f296e",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engDBY",
+      "sourceId": "engDBY",
+      "name": "Darby Translation",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Scriptures, a New Translation from the Original Languages by J. N. Darby",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 180,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engDBY",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engDBY_usfx.zip",
+          "fileName": "engDBY_usfx.zip",
+          "sizeBytes": 2763677,
+          "sha256": "498058e7250d204aa14292625dcdc0f251d6e4ac14daa5ca8098e37689034b27",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engDRA",
+      "sourceId": "engDRA",
+      "name": "Douay-Rheims 1899",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 190,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This Public Domain Bible text is brought to you courtesy of eBible.org. Help support free Bible access at <a href=\"https://eBible.org/give.php\">https://eBible.org/give.php</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engDRA",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engDRA_usfx.zip",
+          "fileName": "engDRA_usfx.zip",
+          "sizeBytes": 3016588,
+          "sha256": "3b0d0553235595bf2c12da76b42adf760e679f7c1af54d177785e97d3111e147",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engWycliffe",
+      "sourceId": "engWycliffe",
+      "name": "Wycliffe Bible portions",
+      "language": "en",
+      "languageName": "English",
+      "description": "This is the Pentateuch and Gospels from The Holy Bible, containing the Old and New Testaments, with the apocryphal books, in the earliest English version made from the latin Vulgate by John Wycliffe and his followers. c.1395",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 200,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engWycliffe",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engWycliffe_usfx.zip",
+          "fileName": "engWycliffe_usfx.zip",
+          "sizeBytes": 462715,
+          "sha256": "2b33626abdaa9ae6a036f229a9eff9aaec68e69d2635c9e6a982adee5d88c83c",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engasvbt",
+      "sourceId": "engasvbt",
+      "name": "ASV Byzantine Text",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible with Apocrypha, American Standard Version conformed to the Byzantine Text New Testament",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 210,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Changes to the ASV dedicated to the Public Domain by Adam Boyd in 2021. The ASV itself is in the Public Domain due to copyright expiration.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engasvbt",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engasvbt_usfx.zip",
+          "fileName": "engasvbt_usfx.zip",
+          "sizeBytes": 3251882,
+          "sha256": "7137929520098b0c2833ef9e0ea99d9864ef64fe52990173bdfa900045b57093",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engbsb",
+      "sourceId": "engbsb",
+      "name": "English Berean Standard Bible",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible in English: Berean Standard Bible",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 220,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engbsb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engbsb_usfx.zip",
+          "fileName": "engbsb_usfx.zip",
+          "sizeBytes": 3083384,
+          "sha256": "439b3e585d5f0b62933212cf59f9e11c9f98d05fcd57014d3e20749afcebfc40",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "enggnv",
+      "sourceId": "enggnv",
+      "name": "Geneva Bible 1599",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Geneva Bible in Old English of 1599",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 230,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This digital copy is freely available world-wide, with no copyright restrictions, courtesy of <a href=\"https://eBible.org\">eBible.org</a> and many others. Note that the spelling used is the original spelling, which is not modern English.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=enggnv",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/enggnv_usfx.zip",
+          "fileName": "enggnv_usfx.zip",
+          "sizeBytes": 1501962,
+          "sha256": "dfbf26071f7b9aa55e0ffa20a372777c7cadf6676cfd25e35b39f7a074437115",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engjps",
+      "sourceId": "engjps",
+      "name": "JPS TaNaKH 1917",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Jewish Bible (Old Testament) in English, published by the Jewish Publication Society in 1917",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 240,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This copy of the Old JPS TaNaKH by the <a href=\"https://jps.org/\">Jewish Publication Society</a> is brought to you courtesy of <a href=\"https://eBible.org\">eBible.org</a>. For the new JPS TaNaKH (1972, 1978, 1980), please see <a href=\"https://jps.org/\">jps.org</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engjps",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engjps_usfx.zip",
+          "fileName": "engjps_usfx.zip",
+          "sizeBytes": 1132370,
+          "sha256": "2490670d6d533140e1907b05ec8794d838b007131fb464117cec97c621f5788e",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engkjvcpb",
+      "sourceId": "engkjvcpb",
+      "name": "KJV Cambridge Paragraph",
+      "language": "en",
+      "languageName": "English",
+      "description": "The King James Version or Authorized Version of the Holy Bible, Cambridge Paragraph Bible edition",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 250,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Letters patent issued by King James with no expiration date means that to print this translation in the United Kingdom or import printed copies into the UK, you need permission. Currently, the Cambridge University Press, the Oxford University Press, and Collins have the exclusive right to print this Bible translation in the UK. This royal decree has no effect outside of the UK, where…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engkjvcpb",
+      "licenseNotesPath": "licenses/bibles/kjvcpb.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engkjvcpb_usfx.zip",
+          "fileName": "engkjvcpb_usfx.zip",
+          "sizeBytes": 1926569,
+          "sha256": "51f68d59e1a89a611ade0e5d7af8fc2c2bd8b965aa2e5f55c9ab6fdbf285bbfd",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "englee",
+      "sourceId": "englee",
+      "name": "Leeser Tanakh",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Isaac Leeser Tanakh (Jewish Bible)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 260,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=englee",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/englee_usfx.zip",
+          "fileName": "englee_usfx.zip",
+          "sizeBytes": 1187545,
+          "sha256": "477efa1bf4c74f72aca4bf23027c7eb40ee741bc5ec11366eeb0dd0b12a3dcc6",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "englxxup",
+      "sourceId": "englxxup",
+      "name": "Updated Brenton English Septuagint",
+      "language": "en",
+      "languageName": "English",
+      "description": "Spelling and formatting update of the Brenton English Septuagint with Apocrypha",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 270,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Original work was by Sir Lancelot C. L. Brenton in 1851. CC0 Public Domain dedication on language updates by Adam Boyd in 2020.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=englxxup",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/englxxup_usfx.zip",
+          "fileName": "englxxup_usfx.zip",
+          "sizeBytes": 1466101,
+          "sha256": "e86d9e201a78bb4a1b104a84ac61f79bbf12e5c3bd06e2fcbdc374133af0ebb8",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engmet",
+      "sourceId": "engmet",
+      "name": "Masoretic English Tanakh",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Tanakh (Law, Prophets, and Writings) of the Holy Bible in English, conformed to the Masoretic Text.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 280,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Extracted from the Berean Standard Bible 2026 and conformed to the Masoretic Text, as represented by the Westminster Leningrad Codex by David Kaye. Dedicated by David Kaye to the Public Domain 13 October 2026. The base Berean Standard Version was dedicated to the Public Domain by their translation team.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engmet",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engmet_usfx.zip",
+          "fileName": "engmet_usfx.zip",
+          "sizeBytes": 1290333,
+          "sha256": "1315ec645a11ad3028e36875bbe90e1bde5401e8d5efb23758359e8249a01720",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engmsb",
+      "sourceId": "engmsb",
+      "name": "Majority Standard BIble",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible in English, Majority Standard Bible",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 290,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain The Holy Bible, Majority Standard Bible, MSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at MajorityBible.com.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engmsb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engmsb_usfx.zip",
+          "fileName": "engmsb_usfx.zip",
+          "sizeBytes": 2826468,
+          "sha256": "b082f29839a40019e71a82c233948ed6c14f15cbf431b0e7b855990434a252e2",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engnoy",
+      "sourceId": "engnoy",
+      "name": "Noyes Bible",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible, translated into English by George Noyes (1869)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 300,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engnoy",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engnoy_usfx.zip",
+          "fileName": "engnoy_usfx.zip",
+          "sizeBytes": 869332,
+          "sha256": "19c8dd2a91f47bc966b6bd5bc37d6c5bca05a44d17f8d081f23fe5ea548330e4",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engoebcw",
+      "sourceId": "engoebcw",
+      "name": "Open English Bible (Commonwealth)",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible, Open English Bible translation, with Commonwealth spelling",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 310,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Please see <a href=\"http://openenglishbible.org/\">OpenEnglishBible.org/</a> for information about this translation.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engoebcw",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engoebcw_usfx.zip",
+          "fileName": "engoebcw_usfx.zip",
+          "sizeBytes": 1283336,
+          "sha256": "9c3a73577b5a0febe8b9ecebfb34236f50cc6a45c9f287f7dae89ac9a1cfc56e",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engoebus",
+      "sourceId": "engoebus",
+      "name": "Open English Bible (US)",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible, Open English Bible translation, U. S. spelling edition",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 320,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Please see <a href=\"http://openenglishbible.org/\">OpenEnglishBible.org/</a> for information about this translation.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engoebus",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engoebus_usfx.zip",
+          "fileName": "engoebus_usfx.zip",
+          "sizeBytes": 1283413,
+          "sha256": "671c6dc94fa06812e5c039eedfd5b1f96e7ed56637d4df73d757386b2173a19e",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engoke",
+      "sourceId": "engoke",
+      "name": "Targum Onkelos Etheridge",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Targums of Onkelos and Jonathan Ben Uzziel On the Pentateuch With The Fragments of the Jerusalem Targum From the Chaldee by J. W. Etheridge, M.A. First Published 1862-65.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 330,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engoke",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engoke_usfx.zip",
+          "fileName": "engoke_usfx.zip",
+          "sizeBytes": 294616,
+          "sha256": "9ac67ac97e8fcde733b19fa7ada0994862beb3693ec7bd3db58afd30e30450bf",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engtnt",
+      "sourceId": "engtnt",
+      "name": "Tyndale NT",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Tyndale New Testament (1534)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 340,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engtnt",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engtnt_usfx.zip",
+          "fileName": "engtnt_usfx.zip",
+          "sizeBytes": 390975,
+          "sha256": "44e3dbc4a7d631d4d219ce7fd1b5db424507e1c5494f36fe70b2b947da7de80f",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engwebp",
+      "sourceId": "engwebp",
+      "name": "World English Bible",
+      "language": "en",
+      "languageName": "English",
+      "description": "The World English Bible is a Public Domain translation of the Holy Bible into modern English. This edition omits the Deuterocanon/Apocrypha, but is otherwise identical to the World English Bible Updated.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 350,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain The World English Bible is in the Public Domain. You may copy it freely. \"World English Bible\" is a trademark that may only be used to refer to faithful copies of the text of the World English Bible as distributed from http://eBible.org.This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access li…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engwebp",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engwebp_usfx.zip",
+          "fileName": "engwebp_usfx.zip",
+          "sizeBytes": 3316213,
+          "sha256": "21e3b4fb18cc6627e8f9251ee4273f1182e3540bc5cf78c84ac74eddeb5a72d2",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engwebpb",
+      "sourceId": "engwebpb",
+      "name": "World English Bible British Edition",
+      "language": "en",
+      "languageName": "English",
+      "description": "The World English Bible British Edition is a Public Domain translation of the Holy Bible into contemporary British/International English. This edition only contains the 66 books of the Old and New Testament..",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 360,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain The World English Bible is in the Public Domain. You may copy it freely. \"World English Bible\" is a trademark that may only be used to refer to faithful copies of the text of the World English Bible as distributed from https://eBible.org. This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access …",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engwebpb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engwebpb_usfx.zip",
+          "fileName": "engwebpb_usfx.zip",
+          "sizeBytes": 3374304,
+          "sha256": "cc93befadcfd151734a2840fe8759e67d2f212565ed764593a5cf8d93d8f02ad",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engwebster",
+      "sourceId": "engwebster",
+      "name": "Webster Bible",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible, Containing the Old and New Testaments, in the Common Version, with Amendments of the language by Noah Webster, LL.D.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 370,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engwebster",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engwebster_usfx.zip",
+          "fileName": "engwebster_usfx.zip",
+          "sizeBytes": 1516440,
+          "sha256": "5c3cd24a7749a2e8e1d8713549f565afcacb9ab6cbbeabdba98ce28e50c12c81",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engwebu",
+      "sourceId": "engwebu",
+      "name": "World English Bible Updated",
+      "language": "en",
+      "languageName": "English",
+      "description": "The Holy Bible in English, World English Bible Updated translation. This edition in American English uses \"LORD\" or \"GOD\" (all caps) for God's Proper Name in the Old Testament. It is otherwise identical to the Classic edition.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 380,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain The World English Bible is in the Public Domain. You may copy it freely. \"World English Bible\" is a trademark that may only be used to refer to faithful copies of the text of the World English Bible as distributed from https://eBible.org. This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access …",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engwebu",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engwebu_usfx.zip",
+          "fileName": "engwebu_usfx.zip",
+          "sizeBytes": 3317152,
+          "sha256": "48f861bfd09fc34b67dac2e9b29de6b18ca1a23fcbd9f111cdf10c3e241341d5",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engwmb",
+      "sourceId": "engwmb",
+      "name": "World Messianic Bible",
+      "language": "en",
+      "languageName": "English",
+      "description": "The World Messianic Bible is a Public Domain translation of the Holy Bible into modern English as spoken among Messianic Jews. It has also been called the World English Bible: Messianic Edition and the Hebrew Names Version.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 390,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access like this going, please visit <a href=\"https://eBible.org/give.php\">https://eBible.org/give.php</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engwmb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engwmb_usfx.zip",
+          "fileName": "engwmb_usfx.zip",
+          "sizeBytes": 2959794,
+          "sha256": "0a7dc5a6ef302cb2ff5ec527b2f42e34c269b204caa5ee35764ba60efca5dda1",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engwmbb",
+      "sourceId": "engwmbb",
+      "name": "World Messianic Bible British Edition",
+      "language": "en",
+      "languageName": "English",
+      "description": "The World Messianic Bible British Edition is a Public Domain translation of the Holy Bible into modern English as spoken among Messianic Jews outside of the United States of America. This translation is also known as the World English Bible: British Messianic Edition.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 400,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access like this going, please visit <a href=\"https://eBible.org/give.php\">https://eBible.org/give.php</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engwmbb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engwmbb_usfx.zip",
+          "fileName": "engwmbb_usfx.zip",
+          "sizeBytes": 2959635,
+          "sha256": "ddffc2328ed2fc57a1d3073edf0f55213e9a93f5f67efdcf302bc1d83f6d7568",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "engylt",
+      "sourceId": "engylt",
+      "name": "Young's Literal Translation",
+      "language": "en",
+      "languageName": "English",
+      "description": "Young's Literal Translation of the Holy Bible",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 410,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access like this going, please visit <a href=\"https://eBible.org/give.php\">https://eBible.org/give.php</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=engylt",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/engylt_usfx.zip",
+          "fileName": "engylt_usfx.zip",
+          "sizeBytes": 1481298,
+          "sha256": "27dc355ae2094d60303f5236cd562afba0a815695e885ad9c99b738fea1934aa",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "arb-vd",
+      "sourceId": "arb-vd",
+      "name": "Arabic Van Dyck Bible",
+      "language": "arb",
+      "languageName": "Arabic",
+      "description": "Arabic Van Dyck translation of the Holy Bible",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 420,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=arb-vd",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/arb-vd_usfx.zip",
+          "fileName": "arb-vd_usfx.zip",
+          "sizeBytes": 1840970,
+          "sha256": "328a7927525cccdd89b21b3b35616fab39ff3771d6698e04fa02a713e5736011",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "arp",
+      "sourceId": "arp",
+      "name": "Arapaho Luke",
+      "language": "arp",
+      "languageName": "Arapaho",
+      "description": "The Gospel According to Luke in the Arapaho Language of the United States of America",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 430,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=arp",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/arp_usfx.zip",
+          "fileName": "arp_usfx.zip",
+          "sizeBytes": 75890,
+          "sha256": "bc76dd801f3f9d7d0b7ed815733b3126bb03b79fb42a559fbf8218d0b1c83866",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "awk",
+      "sourceId": "awk",
+      "name": "Awabakal Luke",
+      "language": "awk",
+      "languageName": "Awabakal",
+      "description": "The Gospel According to Luke in the Awabakal language of Australia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 440,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=awk",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/awk_usfx.zip",
+          "fileName": "awk_usfx.zip",
+          "sizeBytes": 77821,
+          "sha256": "a3183a50b41916dd0e2a4fa41f74f1448059bc6e716f38a025ec3609da17c26a",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "bea",
+      "sourceId": "bea",
+      "name": "Beaver Mark",
+      "language": "bea",
+      "languageName": "Beaver",
+      "description": "The Gospel According to Mark in the Beaver language of Canada",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 450,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Originally published in 1886 by the British and Foriegn Bible Society. This book is now in the PUBLIC DOMAIN.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=bea",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/bea_usfx.zip",
+          "fileName": "bea_usfx.zip",
+          "sizeBytes": 57689,
+          "sha256": "b8c04a21f07576f57c26460f63ceba5ef0defc85af98318cd6d14110b4c532f6",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "bla",
+      "sourceId": "bla",
+      "name": "Blackfoot Matthew",
+      "language": "bla",
+      "languageName": "Blackfoot",
+      "description": "The Gospel According to St. Matthew in the Blackfoot language of Canada",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 460,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This C. M. S. publication by the British and Foreign Bible Society in 1890 is in the PUBLIC DOMAIN (not copyrighted). Conversion to USFM was courtesy of the <a href=\"https://dbs.org\">Digital Bible Society</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=bla",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/bla_usfx.zip",
+          "fileName": "bla_usfx.zip",
+          "sizeBytes": 76949,
+          "sha256": "04f1e64ee156a451797b265471b4461fde7ec8e32d8467d34a55f41121463608",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "breBRG",
+      "sourceId": "breBRG",
+      "name": "Breton Gospels",
+      "language": "bre",
+      "languageName": "Breton",
+      "description": "The Gospels in the Breton language of France, 1827 edition",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 470,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=breBRG",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/breBRG_usfx.zip",
+          "fileName": "breBRG_usfx.zip",
+          "sizeBytes": 191451,
+          "sha256": "fceee0b3fc382cd80e09bbd29e90e0af9af1433f0b650983c64c0eb9a9fde737",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "myajvb",
+      "sourceId": "myajvb",
+      "name": "Judson Burmese Bible",
+      "language": "mya",
+      "languageName": "Burmese",
+      "description": "The Holy Bible in the Burmese language of Myanmar, Judson version of 1840",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 480,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=myajvb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/myajvb_usfx.zip",
+          "fileName": "myajvb_usfx.zip",
+          "sizeBytes": 3219075,
+          "sha256": "cde374b05e12e10a7bf0b6d4d4c7ce912d862b8b76c0c58032b4071e0639b6a6",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "cha",
+      "sourceId": "cha",
+      "name": "Chamorro Gospels, Acts, and Psalms",
+      "language": "cha",
+      "languageName": "Chamorro",
+      "description": "The four Gospels, Acts, and Psalms in the Chamorro language of Guam and Northern Marianas Islands territories of the United States of America",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 490,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=cha",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/cha_usfx.zip",
+          "fileName": "cha_usfx.zip",
+          "sizeBytes": 319437,
+          "sha256": "f4e18855197fa10b2a555c295c82dee5c761087e3518593402ba777b4784f7c7",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "cekak",
+      "sourceId": "cekak",
+      "name": "Asang Khongca Bible",
+      "language": "cek",
+      "languageName": "Chin, Eastern Khumi",
+      "description": "The Holy Bible in the Asang Khongca language of Mynmar",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 500,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Published in Mynmar, which is not a signatory to international copyright treaties. Copyright may apply locally in Mynmar. Translator names withheld for security reasons.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=cekak",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/cekak_usfx.zip",
+          "fileName": "cekak_usfx.zip",
+          "sizeBytes": 1560910,
+          "sha256": "760d5f9413ef73808242df836afc982bc14072046a6cb6839a6fc1398bc362a0",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "hlt",
+      "sourceId": "hlt",
+      "name": "Matupi Chin Standard Bible w/ Strongs",
+      "language": "hlt",
+      "languageName": "Chin, Matu",
+      "description": "The Holy Bible in the Matupi Chin language of Mynmar with Strong's numbers",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 510,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Published in Mynmar, which is not a signatory to international copyright treaties. Copyright may apply locally in Mynmar.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=hlt",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/hlt_usfx.zip",
+          "fileName": "hlt_usfx.zip",
+          "sizeBytes": 2607559,
+          "sha256": "dea1eb4d92885f8af9dd7c491868effb616752df6eed7091f03cdf3f2dbf3690",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "cmn-cu89s",
+      "sourceId": "cmn-cu89s",
+      "name": "Chinese Union Version (simplified)",
+      "language": "cmn",
+      "languageName": "Chinese",
+      "description": "Chinese Union Version (simplified)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 520,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=cmn-cu89s",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/cmn-cu89s_usfx.zip",
+          "fileName": "cmn-cu89s_usfx.zip",
+          "sizeBytes": 1509687,
+          "sha256": "3491c5c358fafc4e6785e542b6fae1bd0ab9dc7cf7d8e0cf0e90f9584f368a17",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "cmn-cu89t",
+      "sourceId": "cmn-cu89t",
+      "name": "Chinese Union Version (traditional)",
+      "language": "cmn",
+      "languageName": "Chinese",
+      "description": "Chinese Union Version (traditional)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 530,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=cmn-cu89t",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/cmn-cu89t_usfx.zip",
+          "fileName": "cmn-cu89t_usfx.zip",
+          "sizeBytes": 1519199,
+          "sha256": "512410390f721e3bb0d6c096213b196609e45508c98c7d5e2710fab2607c7a01",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "cmnswcb",
+      "sourceId": "cmnswcb",
+      "name": "World Chinese Bible",
+      "language": "cmn",
+      "languageName": "Chinese, Mandarin",
+      "description": "World Chinese Bible",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 540,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain 《世界中文圣经》为译本草稿。如果您发现任何需要改进之处，请发送电子邮件至 cmnswcb@ebible.org。",
+      "officialSourceUrl": "https://ebible.org/details.php?id=cmnswcb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/cmnswcb_usfx.zip",
+          "fileName": "cmnswcb_usfx.zip",
+          "sizeBytes": 1589794,
+          "sha256": "5fc59e10903cb78409ddd62659cc84b858d16488dbf262f44bc2238d7765fb96",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "copbhc",
+      "sourceId": "copbhc",
+      "name": "Coptic Boharic NT",
+      "language": "cop",
+      "languageName": "Coptic",
+      "description": "The New Testament in the Boharic (Northern) dialect of the Coptic language of Egypt",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 550,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=copbhc",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/copbhc_usfx.zip",
+          "fileName": "copbhc_usfx.zip",
+          "sizeBytes": 463104,
+          "sha256": "363e41d5aa8177610182bec5a954d03e9cca6c27b58f5903a911a544deb624ba",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "copcnt",
+      "sourceId": "copcnt",
+      "name": "Coptic NT",
+      "language": "cop",
+      "languageName": "Coptic",
+      "description": "The New Testament in the Coptic language of Egypt",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 560,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=copcnt",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/copcnt_usfx.zip",
+          "fileName": "copcnt_usfx.zip",
+          "sizeBytes": 486567,
+          "sha256": "840517d934eb11ec06e0551954d3068df841c3fa497873e9bb4280a4588cbdcc",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "hrv",
+      "sourceId": "hrv",
+      "name": "Croatian Bible",
+      "language": "hrv",
+      "languageName": "Croatian",
+      "description": "The Holy Bible in the Croatian language, translated by Ivan Šarić Sarajevo",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 570,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=hrv",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/hrv_usfx.zip",
+          "fileName": "hrv_usfx.zip",
+          "sizeBytes": 1720541,
+          "sha256": "b73a799970ac5875b646a3a92a35f42f91d677eed9386bddc1d45e5ea4cb4df0",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ces1613",
+      "sourceId": "ces1613",
+      "name": "Czech Kralická Bible 1613",
+      "language": "ces",
+      "languageName": "Czech",
+      "description": "The Holy Bible in the Czech language from the last Kralická edition of 1613.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 580,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This PUBLIC DOMAIN (not copyrighted) Bible translation is brought to you courtesy of <a href=\"https://eBible.org\">eBible.org</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ces1613",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ces1613_usfx.zip",
+          "fileName": "ces1613_usfx.zip",
+          "sizeBytes": 1588723,
+          "sha256": "9a3520dd5002fbce469fb1b04b245f018539da40fa0dc05cdbe3c080529ba392",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "dif",
+      "sourceId": "dif",
+      "name": "Dieri NT",
+      "language": "dif",
+      "languageName": "Dieri",
+      "description": "The New Testament in the Dieri language of Australia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 590,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=dif",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/dif_usfx.zip",
+          "fileName": "dif_usfx.zip",
+          "sizeBytes": 368183,
+          "sha256": "e72c70f1b26149d32aab4b922679c59ac3fb76d4ec4dea4c76b11358b1980019",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "nld",
+      "sourceId": "nld",
+      "name": "Dutch Bible 1917",
+      "language": "nld",
+      "languageName": "Dutch",
+      "description": "The Holy Bible in Dutch, 1917",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 600,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=nld",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/nld_usfx.zip",
+          "fileName": "nld_usfx.zip",
+          "sizeBytes": 1568292,
+          "sha256": "361619a9e0c0136a1231086233e8352e9fb386e4bf4d670bf956661c8c61918e",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "nld1939",
+      "sourceId": "nld1939",
+      "name": "Dutch Bible, Petrus Canisius",
+      "language": "nld",
+      "languageName": "Dutch",
+      "description": "The Holy Bible in Dutch, Petrus Canisius translation, 1939",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 610,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain <p>Eerste uitgave: Het Spectrum, Utrecht, Brussel, 1939</p> <p> De Petrus Canisiusvertaling is een Nederlandse rooms-katholieke bijbelvertaling, waarvan de eerste complete uitgave verscheen in 1939. De volledige naam luidt: \"De Heilige Schrift, vertaling uit de grondtekst met aantekeningen, in opdracht van de Apologetische Vereniging 'Petrus Canisius' ondernomen met goedkeuring van d…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=nld1939",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/nld1939_usfx.zip",
+          "fileName": "nld1939_usfx.zip",
+          "sizeBytes": 1818932,
+          "sha256": "ef075652e37da358de21e0a9411a06384d2be40c77977f0bdea906bb022a0e97",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "nldov",
+      "sourceId": "nldov",
+      "name": "Dutch OpenVertaling",
+      "language": "nld",
+      "languageName": "Dutch",
+      "description": "The Holy Bible in Dutch,  OpenVertaling translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 620,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain CC0 1.0 een project van William Carey Missions https://williamcareymissions.nl/",
+      "officialSourceUrl": "https://ebible.org/details.php?id=nldov",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/nldov_usfx.zip",
+          "fileName": "nldov_usfx.zip",
+          "sizeBytes": 5576532,
+          "sha256": "f1c06e753de12dad0dab62bb4f6be15a7c82413db4ebcb127ff220b11f184e4d",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "nldovp",
+      "sourceId": "nldovp",
+      "name": "Dutch OpenWoord",
+      "language": "nld",
+      "languageName": "Dutch",
+      "description": "The Holy Bible in Dutch, OpenWoord translation (a paraphrase of the Statenvertaling)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 630,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain een project van William Carey Missions https://williamcareymissions.nl/",
+      "officialSourceUrl": "https://ebible.org/details.php?id=nldovp",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/nldovp_usfx.zip",
+          "fileName": "nldovp_usfx.zip",
+          "sizeBytes": 1854963,
+          "sha256": "bc56bc3ea65be8c7ff03ca071fb59b83a075eda5609871aa96ea47de56a7d12e",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "epo",
+      "sourceId": "epo",
+      "name": "Esperanto Bible",
+      "language": "epo",
+      "languageName": "Esperanto",
+      "description": "The Holy Bible in Esperanto (1910)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 640,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=epo",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/epo_usfx.zip",
+          "fileName": "epo_usfx.zip",
+          "sizeBytes": 1444071,
+          "sha256": "610f475b57e74fcaf825b6fe4d8f0175c4a38a21846bdf4be39e055ea6dfbe46",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "fraLSG",
+      "sourceId": "fraLSG",
+      "name": "French Louis Segond 1910 Bible",
+      "language": "fra",
+      "languageName": "French",
+      "description": "The Holy Bible in French, Louis Segond version of 1910",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 650,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Cette Bible est dans le domaine public. Il n'est pas protégé par copyright. This Bible is in the Public Domain. It is not copyrighted.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=fraLSG",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/fraLSG_usfx.zip",
+          "fileName": "fraLSG_usfx.zip",
+          "sizeBytes": 3468665,
+          "sha256": "fe059525d3167c70c22777e6cb6d578eb1e63095904f61fed0a857c4f643ac0e",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "fra_fob",
+      "sourceId": "fra_fob",
+      "name": "French Ostervald Bible",
+      "language": "fra",
+      "languageName": "French",
+      "description": "The Holy Bible in French, Ostervald",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 660,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=fra_fob",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/fra_fob_usfx.zip",
+          "fileName": "fra_fob_usfx.zip",
+          "sizeBytes": 2977559,
+          "sha256": "58386f70b2ae135dca7d1dc1d905082d51e6e45a18ffc0f9a8b7e0d6142fcf86",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "frajnd",
+      "sourceId": "frajnd",
+      "name": "French: Bible J.N. Darby",
+      "language": "fra",
+      "languageName": "French",
+      "description": "French: Bible J.N. Darby",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 670,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=frajnd",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/frajnd_usfx.zip",
+          "fileName": "frajnd_usfx.zip",
+          "sizeBytes": 1743392,
+          "sha256": "e9b5d0988edd38a69a0997162137524c2a113885d6c32b37a36398ab3124cfdb",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "frasbl",
+      "sourceId": "frasbl",
+      "name": "French Free Holy Bible for the World",
+      "language": "fra",
+      "languageName": "French",
+      "description": "The Holy Bible in French, Sainte Bible Libre pour le monde translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 680,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.fr\">Domaine Public</a><br/> Il s'agit d'un brouillon de traduction. Il est en cours de relecture et d'édition. Si vous trouvez des erreurs, veuillez nous en informer à <a href=\"https://eBible.org/cgi-bin/contact.cgi\">https://eBible.org/cgi-bin/contact.cgi</a>.<br/> This is a draft translation. It is being proofread and e…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=frasbl",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/frasbl_usfx.zip",
+          "fileName": "frasbl_usfx.zip",
+          "sizeBytes": 3521760,
+          "sha256": "73add891c5ccfc15df02a3bc1d375377618137fbeea47080cb6f4f0f25533964",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "deu1912",
+      "sourceId": "deu1912",
+      "name": "German Luther Bible 1912",
+      "language": "deu",
+      "languageName": "German, Standard",
+      "description": "The Holy Bible in German, Luther 1912",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 690,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=deu1912",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/deu1912_usfx.zip",
+          "fileName": "deu1912_usfx.zip",
+          "sizeBytes": 2505106,
+          "sha256": "20c42f8288f4b49b5c7d988657549aa2d0dafdb9b0997e4eff53818ed7c3ed08",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "deuelo",
+      "sourceId": "deuelo",
+      "name": "German Unrevised Elberfelder Bible",
+      "language": "deu",
+      "languageName": "German, Standard",
+      "description": "The Holy Bible in German, Unrevised Elberfelder 1905",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 700,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=deuelo",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/deuelo_usfx.zip",
+          "fileName": "deuelo_usfx.zip",
+          "sizeBytes": 1598451,
+          "sha256": "b250b9592e32fb78442f6b5744dea29c256b6d34c407f071bb8993b39bbb5e0f",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "deutkw",
+      "sourceId": "deutkw",
+      "name": "German Textbibel",
+      "language": "deu",
+      "languageName": "German, Standard",
+      "description": "The Holy Bible in German, translation by Kautzsch und Weizsäcker 1906",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 710,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Quelle: Textbibel.de (Hans J. Herbst Mitarbeit bei der Digitalisierung) ist frei!",
+      "officialSourceUrl": "https://ebible.org/details.php?id=deutkw",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/deutkw_usfx.zip",
+          "fileName": "deutkw_usfx.zip",
+          "sizeBytes": 1703537,
+          "sha256": "e0b6e674a13598754efca667d03b6a38083b8d7d61f1770ff2e3e79c7cbc972d",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grc-tisch",
+      "sourceId": "grc-tisch",
+      "name": "Tischendorf Greek NT",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "The New Testament in Koine Greek, based on Tischendorf's 8th edition",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 720,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Tischendorf's 8th edition Greek New Testament with morphological tags Version 2.7 Based on G. Clint Yale's Tischendorf text and on Dr. Maurice A. Robinson's Public Domain Westcott-Hort text Edited by Ulrik Sandborg-Petersen This text and its analysis are in the Public Domain. Copy freely.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grc-tisch",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grc-tisch_usfx.zip",
+          "fileName": "grc-tisch_usfx.zip",
+          "sizeBytes": 1103426,
+          "sha256": "79520df2f94ad5d1c5394d7f0b577919ef06931171fa426d6cf7957e1e0a1cce",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grcbrent",
+      "sourceId": "grcbrent",
+      "name": "Brenton Septuagint",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "The Greek Septuagint with Apocrypha, compiled by Sir Lancelot C. L. Brenton",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 730,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grcbrent",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grcbrent_usfx.zip",
+          "fileName": "grcbrent_usfx.zip",
+          "sizeBytes": 1816952,
+          "sha256": "aea14a058c2142dc04c7ba0597e7550fbe8b61a85782c3ec65c4bf90d3485ab1",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grcbyz",
+      "sourceId": "grcbyz",
+      "name": "Byzantine Greek  NT",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "1904 Patriarchal Greek New Testament with 20 correcctions from later editions",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 740,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grcbyz",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grcbyz_usfx.zip",
+          "fileName": "grcbyz_usfx.zip",
+          "sizeBytes": 758306,
+          "sha256": "8af83154804dc8b60f843f464090a2c10f7bc03d44b64ac239170464a2e8da4a",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grclxx",
+      "sourceId": "grclxx",
+      "name": "SEPTUAGINTA",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "The Old Testament in Ancient Greek, Septuagint translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 750,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain <p>ORTHODOX MEDIA NETWORK-ΟΡΘΟΔΟΞΟ ΔΙΚΤΥΟ ΕΝΗΜΕΡΩΣΗΣ</p> <p><p>A Voice from the Heart of Mount Athos to the World</p> <p>Orthodox Media Network (<a href=\"https://vivlos.link/DEqNY\">https://vivlos.link/DEqNY</a>) was founded on Mount Athos – the only monastic republic in the world – with main mission to promote the Holy Scriptures and preserve the spiritual and cultural heritage of Or…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grclxx",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grclxx_usfx.zip",
+          "fileName": "grclxx_usfx.zip",
+          "sizeBytes": 1766313,
+          "sha256": "e65dd57b29e795c346d420561a2e4673e508e4422102066bd60594b7615791e6",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grcmt",
+      "sourceId": "grcmt",
+      "name": "Greek Majority Text NT",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "The Greek New Testament according to the Byzantine Text form. Robinson-Pierpont 2018 edition",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 760,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This public domain Bible translation is brought to you courtesy of eBible.org. If you would like to make a donation to help keep free Bible access like this going, please visit <a href=\"https://eBible.org/give.php\">https://eBible.org/give.php</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grcmt",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grcmt_usfx.zip",
+          "fileName": "grcmt_usfx.zip",
+          "sizeBytes": 827328,
+          "sha256": "e3e68428f07120c7c15ae0d422f9f098cedb548ede7430cbb257c7024fd40cc3",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grcsr",
+      "sourceId": "grcsr",
+      "name": "Solid Rock Greek New Testament",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "Solid Rock Greek New Testament, Scholar's Edition",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 770,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grcsr",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grcsr_usfx.zip",
+          "fileName": "grcsr_usfx.zip",
+          "sizeBytes": 1032594,
+          "sha256": "0e95d5108841156e27382a3fcf52274322c518fa2d109045631eacc1f6375e57",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grctcgnt",
+      "sourceId": "grctcgnt",
+      "name": "Text-Critical Greek NT",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "The New Testament in Ancient Greek with critical text notes",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 780,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain <p>The Text-Critical Greek New Testament is based upon The New Testament in the Original Greek: Byzantine Textform 2018, compiled and arranged by Maurice A. Robinson and William G. Pierpont.</p><p>The following disclaimer is printed in the The New Testament in the Original Greek: Byzantine Textform 2018:</p><p>Anyone is permitted to copy and distribute this text or any portion of thi…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grctcgnt",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grctcgnt_usfx.zip",
+          "fileName": "grctcgnt_usfx.zip",
+          "sizeBytes": 995068,
+          "sha256": "2b8bfcde52afa894e21eaf1405115e37cae7b2f7f708cf742480c0346c49aa1b",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "grctr",
+      "sourceId": "grctr",
+      "name": "Textus Receptus",
+      "language": "grc",
+      "languageName": "Greek, Ancient",
+      "description": "The Greek Textus Receptus New Testament with manuscript annotations by Adam Boyd",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 790,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Manuscript comparison footnotes dedicated to the Public Domain by Adam Boyd. The Greek Textus Receptus New Testament is firmly in the Public Domain due to its age.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=grctr",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/grctr_usfx.zip",
+          "fileName": "grctr_usfx.zip",
+          "sizeBytes": 743153,
+          "sha256": "7da1e9ff8af61f5780e6d0462d39f1e6b020f2e7baaadefad48bfc9c77759388",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "kky",
+      "sourceId": "kky",
+      "name": "Gugu Yimidhirr Matthew Sample",
+      "language": "kky",
+      "languageName": "Guugu Yimidhirr",
+      "description": "9 verses of the Gospel According to Matthew in the Gugu Yimidhirr language of Australia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 800,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=kky",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/kky_usfx.zip",
+          "fileName": "kky_usfx.zip",
+          "sizeBytes": 86014,
+          "sha256": "5fc37854ab99d36c2f2282cf287ce094be0123ce5a5d1fe7f8eb0f056c41940a",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "hat",
+      "sourceId": "hat",
+      "name": "Haitian Creole Bible 1985",
+      "language": "hat",
+      "languageName": "Haitian",
+      "description": "The Holy Bible in Haitian Creole",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 810,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain In the Public Domain due to publication without copyright notice in 1985, and without subsequent registration within 5 years.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=hat",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/hat_usfx.zip",
+          "fileName": "hat_usfx.zip",
+          "sizeBytes": 1521446,
+          "sha256": "d33437dbb096a30ab5af800b468450b17d2e8137073adac84dd62505454c32bc",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "haw1868",
+      "sourceId": "haw1868",
+      "name": "Hawaiian Bible 1868",
+      "language": "haw",
+      "languageName": "Hawaiian",
+      "description": "The Holy Bible in the Hawaiian language of the United States, 1868 revision",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 820,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=haw1868",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/haw1868_usfx.zip",
+          "fileName": "haw1868_usfx.zip",
+          "sizeBytes": 1461841,
+          "sha256": "2b5d344d1521209648944a5ae3e2a05f7637d8d162598d3bb5724014c23822aa",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "hbo",
+      "sourceId": "hbo",
+      "name": "Hebrew Masoretic OT",
+      "language": "hbo",
+      "languageName": "Hebrew",
+      "description": "The Old Testament in ancient Hebrew, following the Masoretic Text",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 830,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=hbo",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/hbo_usfx.zip",
+          "fileName": "hbo_usfx.zip",
+          "sizeBytes": 1562801,
+          "sha256": "a944f7384752f752a91b98abfe8dd4afc739a73f766ea9bc56ad101763f87cc1",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "heb",
+      "sourceId": "heb",
+      "name": "Modern Hebrew Bible",
+      "language": "heb",
+      "languageName": "Hebrew",
+      "description": "The Holy Bible in Modern Hebrew",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 840,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=heb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/heb_usfx.zip",
+          "fileName": "heb_usfx.zip",
+          "sizeBytes": 1180189,
+          "sha256": "5b0a3c3a6e4a3aa3132db794cfcc369fc8a2c6054a1f8de831b572af85f708c8",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "hebsg",
+      "sourceId": "hebsg",
+      "name": "Salkinson Hebrew NT",
+      "language": "heb",
+      "languageName": "Hebrew",
+      "description": "The New Testament in Modern Hebrew, translated by Salkinson and Ginsberg",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 850,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=hebsg",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/hebsg_usfx.zip",
+          "fileName": "hebsg_usfx.zip",
+          "sizeBytes": 482358,
+          "sha256": "5ee9490137e88efe6f9415fda40be7adae28a109f86f22c206ee1e95b7e3f5e8",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ita1885",
+      "sourceId": "ita1885",
+      "name": "Italian Diodati Bible",
+      "language": "ita",
+      "languageName": "Italian",
+      "description": "The Holy Bible in Italian, translated by Giovanni Diodati in 1641 and revised in 1821",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 860,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ita1885",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ita1885_usfx.zip",
+          "fileName": "ita1885_usfx.zip",
+          "sizeBytes": 2069653,
+          "sha256": "57433c1c666a86e21c1eafe32936759c01b96ef954328782e4bc5cb2d7abe4c4",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ita1927",
+      "sourceId": "ita1927",
+      "name": "Italian Riveduta Bible",
+      "language": "ita",
+      "languageName": "Italian",
+      "description": "The Holy Bible in Italian, Riveduta 1927",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 870,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ita1927",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ita1927_usfx.zip",
+          "fileName": "ita1927_usfx.zip",
+          "sizeBytes": 1586522,
+          "sha256": "dba8b8271f5f01c59638332b24e7535c2db304c16404a9619a59c4b9cc5e22ce",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "itafb",
+      "sourceId": "itafb",
+      "name": "Italian Freedom Bible",
+      "language": "ita",
+      "languageName": "Italian",
+      "description": "The Holy Bible in Italian, Freedom Bible Translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 880,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Destinato al pubblico dominio da eBible.org (CC0).<br/> Questa è una bozza di traduzione della Bibbia. Si prega di inviare commenti e suggerimenti per il miglioramento a eBible.org+itafb@gmail.com.<br/> Dedicated to the Public Domain by eBible.org (CC0).<br/> This is a draft Bible translation. Please direct comments and suggestions for improvement to eBible.org+itafb@gmail.com.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=itafb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/itafb_usfx.zip",
+          "fileName": "itafb_usfx.zip",
+          "sizeBytes": 1062658,
+          "sha256": "25f368fa654da3f193cf7c24ac152ff886b9d92aa9ec465a1ab2285fda083605",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "jpn1965",
+      "sourceId": "jpn1965",
+      "name": "New Japanese NT",
+      "language": "jpn",
+      "languageName": "Japanese",
+      "description": "The New Testament in Japanese, 1965 Shinkaiyaku seisho (New Japanese Bible) translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 890,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Gospel of John was first published in 1963. The whole the New Testament was published in 1965. This translation was made by Shinkaiyaku Seisho Kankokai with sponsorship from the Lockman Foundation. The copyright on this New Testament expired on December 31, 2015. An abandonment of copyright statment was on http://bible.salterrae.net/bible/copyright.html. https://ja.wikipedia.org/wiki…",
+      "officialSourceUrl": "https://ebible.org/details.php?id=jpn1965",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/jpn1965_usfx.zip",
+          "fileName": "jpn1965_usfx.zip",
+          "sizeBytes": 451757,
+          "sha256": "4408a156cc7bbf0ef8c37fdfda9e41e55292f53e5d46fd66b86c1772deee9749",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "jpnm",
+      "sourceId": "jpnm",
+      "name": "Japanese Freedom Bible",
+      "language": "jpn",
+      "languageName": "Japanese",
+      "description": "The Holy Bible in the Japanese Language, Freedom Bible translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 900,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain この聖書翻訳には著作権が設定されていません。この聖書翻訳の公式な配布元は eBible.org です。これは翻訳の草案です。この聖書翻訳をより良いものにするため、改善のご提案を ebible.org+jpnm@gmail.com までお寄せください。",
+      "officialSourceUrl": "https://ebible.org/details.php?id=jpnm",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/jpnm_usfx.zip",
+          "fileName": "jpnm_usfx.zip",
+          "sizeBytes": 1655754,
+          "sha256": "35771f630c912c689c230a0e3fc4a7cd4d57b28185554577c2295cdc0ea83481",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "kor",
+      "sourceId": "kor",
+      "name": "Korean Bible 1910",
+      "language": "kor",
+      "languageName": "Korean",
+      "description": "The Holy Bible in Korean, 1910 translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 910,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=kor",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/kor_usfx.zip",
+          "fileName": "kor_usfx.zip",
+          "sizeBytes": 1527048,
+          "sha256": "b8d420785e1ed942204ac1421dbf2a8249c7b3cf4de42bf7acf937441d839fd5",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "kos",
+      "sourceId": "kos",
+      "name": "Kosraean Bible",
+      "language": "kos",
+      "languageName": "Kosraean",
+      "description": "The Holy Bible in the Kosraean language of the Federated States of Micronesia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 920,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This work is in the Public Domain because the copyright has expired.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=kos",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/kos_usfx.zip",
+          "fileName": "kos_usfx.zip",
+          "sizeBytes": 1688113,
+          "sha256": "55706dfab9755c49a6161c6ed43cf09754ce4f57c2d2d1e533b0bbf798106cab",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "latVUC",
+      "sourceId": "latVUC",
+      "name": "Clementine Vulgate 1598",
+      "language": "lat",
+      "languageName": "Latin",
+      "description": "Clementine Vulgate of 1598 with Glossa Ordinaria Migne edition 1880 in Latin",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 930,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=latVUC",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/latVUC_usfx.zip",
+          "fileName": "latVUC_usfx.zip",
+          "sizeBytes": 3716345,
+          "sha256": "0fccff9aabf8ab7a654b9e613431a8b06bcbeb636033b5236311280674bdb31c",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ulk1902",
+      "sourceId": "ulk1902",
+      "name": "Meriam Mir Bible",
+      "language": "ulk",
+      "languageName": "Meriam",
+      "description": "The Four Gospels in the Murray Island or Mer Language of Australia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 940,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This Bible translation is in the Public Domain (not copyrighted) due to copyright expiration.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ulk1902",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ulk1902_usfx.zip",
+          "fileName": "ulk1902_usfx.zip",
+          "sizeBytes": 168619,
+          "sha256": "f5d5a1e0f05894fefb0b58700a543412e9a70be501d87db2ccf44535ff522dba",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "nay",
+      "sourceId": "nay",
+      "name": "Ngarrindjeri Scriptures",
+      "language": "nay",
+      "languageName": "Narrinyeri",
+      "description": "Extracts from the Holy Bible in the Narriyeri language of Australia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 950,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=nay",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/nay_usfx.zip",
+          "fileName": "nay_usfx.zip",
+          "sizeBytes": 43348,
+          "sha256": "7d12f1378c2ac9788dd9f986198bed49cc1fe8d59cc47fd7d8cf9b910775b9e7",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "pesOPV",
+      "sourceId": "pesOPV",
+      "name": "Old Persion Version Bible",
+      "language": "pes",
+      "languageName": "Persian",
+      "description": "The Old Persian Version of the Holy Bible in the Persian language of Iran",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 960,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=pesOPV",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/pesOPV_usfx.zip",
+          "fileName": "pesOPV_usfx.zip",
+          "sizeBytes": 1646851,
+          "sha256": "0eb8a4a10d23e992bf973609e4b6f8b9cbbae0754b337cc11c9cd934c63de8d8",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "pon",
+      "sourceId": "pon",
+      "name": "Pohnpeian NT & Psalms, old alphabet",
+      "language": "pon",
+      "languageName": "Pohnpeian",
+      "description": "The New Testament and Psalms in the Pohnpeian language of the Federated States of Micronesia (old translation, using old alphabet)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 970,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=pon",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/pon_usfx.zip",
+          "fileName": "pon_usfx.zip",
+          "sizeBytes": 422692,
+          "sha256": "f54029a94794ebe1c1c5183694024608f901551db59dbf014d6d533da94e48cb",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "pon-pdn",
+      "sourceId": "pon-pdn",
+      "name": "Pohnpeian NT & Psalms, new alphabet",
+      "language": "pon",
+      "languageName": "Pohnpeian",
+      "description": "The New Testament and Psalms in the Pohnpeian language of the Federated States of Micronesia (old translation, but with new alphabet)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 980,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=pon-pdn",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/pon-pdn_usfx.zip",
+          "fileName": "pon-pdn_usfx.zip",
+          "sizeBytes": 431049,
+          "sha256": "81856d2658cd9110f99afa12c4ccb37460106f61a9d189b1437f231e51966d21",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "porbrbsl",
+      "sourceId": "porbrbsl",
+      "name": "World Portuguese Bible",
+      "language": "por",
+      "languageName": "Portuguese",
+      "description": "The Holy Bible in Portuguese, Brazilian dialect, Bíblia Portuguesa Mundial translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 990,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Este é um rascunho de tradução da Bíblia Sagrada e ainda em revisão. Por favor, relate problemas e sugestões de melhoria para porbrbsl@eBible.org. Esta tradução da Bíblia foi inicialmente chamada de \"Bíblia Sagrada livre para o mundo\".",
+      "officialSourceUrl": "https://ebible.org/details.php?id=porbrbsl",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/porbrbsl_usfx.zip",
+          "fileName": "porbrbsl_usfx.zip",
+          "sizeBytes": 2017914,
+          "sha256": "0e9e168ae34e8a38b98c21186706de04f76013597a5a311b461abc2afe3d2df2",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ron1924",
+      "sourceId": "ron1924",
+      "name": "Romanian Bible (Cyrillic)",
+      "language": "ron",
+      "languageName": "Romanian",
+      "description": "Romanian Bible by Dumitru Cornilescu 1924 in Cyrillic Script",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1000,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This Bible translation is permanently in the public domain (not copyrighted) due to copyright expiration. You may copy and distribute it freely. Această traducere biblică este permanent în domeniul public (fără drepturi de autor) din cauza expirării drepturilor de autor. Puteți să o copiați și să o distribuiți în mod liber.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ron1924",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ron1924_usfx.zip",
+          "fileName": "ron1924_usfx.zip",
+          "sizeBytes": 1822350,
+          "sha256": "5e4cdbed6a626b32ac1cbf57d707bb070c9db19dbd11a7bff2f3fbc130d7a2f2",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ronbl",
+      "sourceId": "ronbl",
+      "name": "Romanian Free Holy Bible",
+      "language": "ron",
+      "languageName": "Romanian",
+      "description": "The New Testament in the Romanian Language, using Latin script, Biblia Liberă translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1010,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Aceasta este o schiță de traducere. Este în curs de revizuire și editare. Dacă găsiți erori, vă rugăm să ni le raportați la ronbl@eBible.org.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ronbl",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ronbl_usfx.zip",
+          "fileName": "ronbl_usfx.zip",
+          "sizeBytes": 416794,
+          "sha256": "ea40db7ffac65b9798f93fc9f0ba8877afb3c72ec8dcfd644e7fd4483f2207c9",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "rusfb",
+      "sourceId": "rusfb",
+      "name": "Russian Freedom Bible",
+      "language": "rus",
+      "languageName": "Russian",
+      "description": "The Holy Bible in Russian, Freedom Bible translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1020,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Это черновой вариант перевода. Пожалуйста, присылайте свои замечания и предложения по улучшению на адрес ebible.org+rusfb@gmail.com.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=rusfb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/rusfb_usfx.zip",
+          "fileName": "rusfb_usfx.zip",
+          "sizeBytes": 1842409,
+          "sha256": "8a315fb8aeadce92325e9a8c6cecb5e89f4d0a69586bec8c38627695dcbb12f1",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "russyn",
+      "sourceId": "russyn",
+      "name": "Russian Synodal Bible",
+      "language": "rus",
+      "languageName": "Russian",
+      "description": "Synodal Translation of the Holy Bible in Russian",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1030,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=russyn",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/russyn_usfx.zip",
+          "fileName": "russyn_usfx.zip",
+          "sizeBytes": 1733574,
+          "sha256": "acd200046b4a4cb9bca8ca375544bc9d58ae10dc64f1862a2b7b73e225931a77",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "srp1865",
+      "sourceId": "srp1865",
+      "name": "Serbian DK Bible (Latin)",
+      "language": "srp",
+      "languageName": "Serbian",
+      "description": "The Holy Bible in Serbian (Latin alphabet), translated by Vuk Karadžić and Đura Daničić",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1040,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Vuk Karadžić translated the New Testament of the Bible in Serbian, publishing it in Vienna in 1847. Đura Daničić assisted Karadžić in that work, and later added an Old Testament translation in 1867. The whole Bible was published in 1868. This copy was brought to you by <a href=\"https://eBible.org\">eBible.org</a>.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=srp1865",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/srp1865_usfx.zip",
+          "fileName": "srp1865_usfx.zip",
+          "sizeBytes": 1493396,
+          "sha256": "a02a3bd04caa2f61ee1ff82e74e5de68125970e7019c58bb9fd773e027eac9c8",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "srp1868",
+      "sourceId": "srp1868",
+      "name": "Serbian DK Bible (Cyrillic)",
+      "language": "srp",
+      "languageName": "Serbian",
+      "description": "The Holy Bible in Serbian, Daničić-Karadžić translation, Cyrillic Alphabet",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1050,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Овај превод Библије је у јавном власништву (није заштићен ауторским правима).",
+      "officialSourceUrl": "https://ebible.org/details.php?id=srp1868",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/srp1868_usfx.zip",
+          "fileName": "srp1868_usfx.zip",
+          "sizeBytes": 1707610,
+          "sha256": "d7c81215a527f3d4484da82b20aa13ea8c485ecb433a1dfbaf72c9131cbd853c",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "spaRV1909",
+      "sourceId": "spaRV1909",
+      "name": "Reina Valera 1909",
+      "language": "spa",
+      "languageName": "Spanish",
+      "description": "The Holy Bible in Spanish, Reina Valera translation of 1909",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1060,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Dominio Público",
+      "officialSourceUrl": "https://ebible.org/details.php?id=spaRV1909",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/spaRV1909_usfx.zip",
+          "fileName": "spaRV1909_usfx.zip",
+          "sizeBytes": 2441278,
+          "sha256": "6fd2db9b7b865f8f0c7eeb9ca859a52e36d532ca8d5a35fbf746310436197b48",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "spabes",
+      "sourceId": "spabes",
+      "name": "La Biblia en Español Sencillo",
+      "language": "spa",
+      "languageName": "Spanish",
+      "description": "The Holy Bible in Simple Spanish, 2026",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1070,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain La Biblia en Español Sencillo 2026<br/> traducido y editado por Irma Flores <br />email: info@audiobiblia.org<br/> <a href=\"https://audiobiblia.org/\">audiobiblia.org</a>",
+      "officialSourceUrl": "https://ebible.org/details.php?id=spabes",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/spabes_usfx.zip",
+          "fileName": "spabes_usfx.zip",
+          "sizeBytes": 2311342,
+          "sha256": "d2843552b3e87df0b211d2c7136f0879fca8046fe7741ab0aacf34538d42f671",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "spabll",
+      "sourceId": "spabll",
+      "name": "Spanish BLL",
+      "language": "spa",
+      "languageName": "Spanish",
+      "description": "The Holy Bible in the Latin American dialect of Spanish, Biblia libre Latinoamericano translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1080,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Este es un borrador de traducción. Está siendo revisado y editado. Si encuentra algún error, infórmenos en spabll@eBible.org.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=spabll",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/spabll_usfx.zip",
+          "fileName": "spabll_usfx.zip",
+          "sizeBytes": 2976317,
+          "sha256": "2a6fe094e660bbd9855bd4773ba81af6fde449e221665023ec73fc9543491ced",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "spablm",
+      "sourceId": "spablm",
+      "name": "Spanish Free Bible for the World",
+      "language": "spa",
+      "languageName": "Spanish",
+      "description": "The Holy Bible in Spanish, Santa Biblia libre para el mundo translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1090,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Este es un borrador de traducción. Está siendo revisado y editado. Si encuentra algún error, infórmenos en spablm@eBible.org.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=spablm",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/spablm_usfx.zip",
+          "fileName": "spablm_usfx.zip",
+          "sizeBytes": 2952840,
+          "sha256": "592d7ace51fa1f0f11b823a88d68a2cd064b59164690187a937e78a3a02defda",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "swh1850",
+      "sourceId": "swh1850",
+      "name": "Swahili Bible",
+      "language": "swh",
+      "languageName": "Swahili",
+      "description": "Portions of the New Testament in the Swahili Language of Kenya, Mozambique, Somalia, and Tanzania, translation by Dr. Johann Ludvig Krapf completed in 1850",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1100,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=swh1850",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/swh1850_usfx.zip",
+          "fileName": "swh1850_usfx.zip",
+          "sizeBytes": 391848,
+          "sha256": "c2290515eae8c4a8fe372d2106ddf1ebc5b4a1c5b772e95c874fb2076cd1af79",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "thafb",
+      "sourceId": "thafb",
+      "name": "Thai Freedom Bible",
+      "language": "tha",
+      "languageName": "Thai",
+      "description": "The Holy Bible in Thai, Freedom Bible translation",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1110,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain นี่เป็นร่างคำแปล โปรดส่งข้อเสนอแนะเพื่อการปรับปรุงมาที่ ebible.org+thafb@gmail.com<br/> This is a draft translation. Please send suggestions for improvement to ebible.org+thafb@gmail.com.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=thafb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/thafb_usfx.zip",
+          "fileName": "thafb_usfx.zip",
+          "sizeBytes": 2062937,
+          "sha256": "e51dda37a6c79c05c54fcab594bb69cd796d39035fee27736f50c48f99626372",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ton",
+      "sourceId": "ton",
+      "name": "Revised West Version",
+      "language": "ton",
+      "languageName": "Tongan",
+      "description": "The Holy Bible in the Tongan language of Tonga, Revised West Version",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1120,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Cover and title page artist: Kitione Vailea<br/> Digital editions and layout: Michael Johnson<br/> Web site: <a href=\"https://eBible.org/ton/\">https://ebible.org/ton/</a><br/> Translator support: <a href=\"https://worldoutreach.org/325\">https://worldoutreach.org/325</a><br/>",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ton",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ton_usfx.zip",
+          "fileName": "ton_usfx.zip",
+          "sizeBytes": 1653143,
+          "sha256": "6b61a1aa3569deb916877846d304d32d67bace2a05c6b81a74dcbad3a3e828ad",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "tsnfb",
+      "sourceId": "tsnfb",
+      "name": "Tswana Freedom Bible",
+      "language": "tsn",
+      "languageName": "Tswana",
+      "description": "The Holy Bible in the Tswana language of Botswana",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1130,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Eno ke thanolo ya Baebele e e kwadilweng. Tsweetswee romela dikakgelo le dikakantsho tsa go tokafatsa mo go eBible.org+tsnfb@gmail.com. This is a draft translation. Comments go to eBible.org+tsnfb@gmail.com.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=tsnfb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/tsnfb_usfx.zip",
+          "fileName": "tsnfb_usfx.zip",
+          "sizeBytes": 204151,
+          "sha256": "b64a59db8a42584cb31fe21f08be1496b752753265bcec3703ddb474db587d8b",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "tsnsa",
+      "sourceId": "tsnsa",
+      "name": "South African Tswana Bible",
+      "language": "tsn",
+      "languageName": "Tswana",
+      "description": "The Holy Bible in the South African dialcet of the Tswana language.",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1140,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Eno ke thanolo ya Baebele e e kwadilweng. Tsweetswee romela dikakgelo le dikakantsho tsa go tokafatsa mo go eBible.org+tsnsa@gmail.com. This is a draft translation. Comments go to eBible.org+tsnsa@gmail.com.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=tsnsa",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/tsnsa_usfx.zip",
+          "fileName": "tsnsa_usfx.zip",
+          "sizeBytes": 57545,
+          "sha256": "583f0854acfd844a124387953ede382c9114d469c07a51dc4e482d7eff151205",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ukr1871",
+      "sourceId": "ukr1871",
+      "name": "Ukrainian Bible by P. Kulish",
+      "language": "ukr",
+      "languageName": "Ukrainian",
+      "description": "The Holy Bible in Ukrainian, translated by P. Kulish and I. Pulyu in 1905",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1150,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Повідомте про помилки тут: <a href=\"https://forms.gle/PAo2uKZqCNnoZGDe7\">https://forms.gle/PAo2uKZqCNnoZGDe7</a>",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ukr1871",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ukr1871_usfx.zip",
+          "fileName": "ukr1871_usfx.zip",
+          "sizeBytes": 1818137,
+          "sha256": "638572215e8410f32df85d3c814dccac84525ea71dd23f142b08c9606ff44cad",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "ukrfb",
+      "sourceId": "ukrfb",
+      "name": "Ukrainian Freedom Bible",
+      "language": "ukr",
+      "languageName": "Ukrainian",
+      "description": "The Holy Bible in Ukrainian, Freedom Bible updated from translation by P. Kulish and I. Pulyu",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1160,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain Повідомте про помилки тут: <a href=\"https://forms.gle/PAo2uKZqCNnoZGDe7\">https://forms.gle/PAo2uKZqCNnoZGDe7</a>",
+      "officialSourceUrl": "https://ebible.org/details.php?id=ukrfb",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/ukrfb_usfx.zip",
+          "fileName": "ukrfb_usfx.zip",
+          "sizeBytes": 1817963,
+          "sha256": "528b539007616415af8d65467acd8824aac9ab4dc11a0d72c87e0d665fb85a6f",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "vie1934",
+      "sourceId": "vie1934",
+      "name": "Vietnamese Bible 1923",
+      "language": "vie",
+      "languageName": "Vietnamese",
+      "description": "The Holy Bible in the Vietnamese language (1923)",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1170,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain NT first published 1923, OT first published 1925. The New Testament permanently and irrevocably entered the Public Domain on January 1, 2019 due to copyright expiration. The Old Testament entered the Public Domain on January 1, 2021. It was probably already in the Public Domain due to failure to comply with formalities earlier.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=vie1934",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/vie1934_usfx.zip",
+          "fileName": "vie1934_usfx.zip",
+          "sizeBytes": 1599118,
+          "sha256": "ab80b24690837a71a96121afd7538d6473b2219941601ea58413b9cfc5b53f2c",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "wro",
+      "sourceId": "wro",
+      "name": "Worrorra Mark and Luke",
+      "language": "wro",
+      "languageName": "Worrorra",
+      "description": "The Gospels According to Mark and Luke in the Worrorra language of Australia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1180,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain This work is in the Public Domain according to the laws of Australia and the United States of America due to copyright expiration in Australia.",
+      "officialSourceUrl": "https://ebible.org/details.php?id=wro",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/wro_usfx.zip",
+          "fileName": "wro_usfx.zip",
+          "sizeBytes": 108243,
+          "sha256": "738835b9d75ba7de7563d73778959a1d0a068395e58686c9e6505e2c63e879d2",
+          "isPreferred": true
+        }
+      ]
+    },
+    {
+      "id": "hebwlc",
+      "sourceId": "hebwlc",
+      "name": "Hebrew OT (WLC)",
+      "language": "heb",
+      "languageName": "עברית",
+      "description": "Hebrew: Westminster Leningrad Codex from the Westminster Hebrew Institute, Philadelphia",
+      "enabled": true,
+      "bundledByDefault": false,
+      "displayOrder": 1190,
+      "rightsStatus": "public_domain",
+      "allowDownload": true,
+      "allowBundling": true,
+      "license": "Public Domain",
+      "licenseUrl": "https://ebible.org/publicdomain.htm",
+      "copyrightNotice": "Public Domain",
+      "officialSourceUrl": "https://ebible.org/details.php?id=hebwlc",
+      "licenseNotesPath": "licenses/bibles/ebible-public-domain.md",
+      "artifacts": [
+        {
+          "format": "usfx",
+          "downloadUrl": "https://raw.githubusercontent.com/PopGTN/bible-data/main/ebible/public-domain/hebwlc_usfx.zip",
+          "fileName": "hebwlc_usfx.zip",
+          "sizeBytes": 1547715,
+          "sha256": "e44ac364493fc66ba7a3c494051e6727c3e58a95f1ad5c9f934bc8151e931b35",
+          "isPreferred": true
         }
       ]
     }

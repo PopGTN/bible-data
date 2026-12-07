@@ -44,8 +44,12 @@ bible-data/
       kjv.md
       kjvcpb.md
       web.md
+      ebible-public-domain.md
   English/
     ...
+  ebible/
+    public-domain/        (eBible.org USFX zips verified as public domain;
+                           see licenses/bibles/ebible-public-domain.md)
   BiblesDatabases/
   Hymn Books/
 ```

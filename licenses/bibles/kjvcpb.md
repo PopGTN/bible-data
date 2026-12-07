@@ -12,10 +12,9 @@
 
 ## Repository Decision
 
-- Current status in catalog: not yet included in production download catalog
-- Suggested rights status if added later: `public_domain`
+- `rightsStatus`: `public_domain`
+- `allowDownload`: `true`
+- `allowBundling`: `true`
 
-## Notes
-
-This source appears usable for future production catalog work, but it is not
-yet part of the current app-facing production list.
+Listed in the production catalog as `engkjvcpb`, downloaded from
+`ebible/public-domain/engkjvcpb_usfx.zip`.
