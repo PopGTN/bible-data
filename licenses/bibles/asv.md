@@ -2,9 +2,9 @@
 
 ## Source Files Reviewed
 
-- `English/asv/eng-asv_usfx/eng-asvmetadata.xml` and `copr.htm` (eBible.org
-  `eng-asv` edition, the source of `English/asv/eng-asv_usfx.xml`)
-- `English/asv/asv_osis.xml` (older OSIS copy, kept as a fallback artifact)
+- `bibles/English/asv/eng-asv_usfx/eng-asvmetadata.xml` and `copr.htm` (eBible.org
+  `eng-asv` edition, the source of `bibles/English/asv/eng-asv_usfx.xml`)
+- `bibles/English/asv/asv_osis.xml` (older OSIS copy, kept as a fallback artifact)
 
 ## Rights Summary
 

@@ -2,8 +2,8 @@
 
 ## Source Files Reviewed
 
-- `English/KJVCPB/engkjvcpb_usfx/engkjvcpbmetadata.xml`
-- `English/KJVCPB/engkjvcpb_usfx/copr.htm`
+- `bibles/English/kjvcpb/engkjvcpb_usfx.zip`: `engkjvcpbmetadata.xml`
+- `bibles/English/kjvcpb/engkjvcpb_usfx.zip`: `copr.htm`
 
 ## Rights Summary
 
@@ -16,5 +16,5 @@
 - `allowDownload`: `true`
 - `allowBundling`: `true`
 
-Listed in the production catalog as `engkjvcpb`, downloaded from
-`ebible/public-domain/engkjvcpb_usfx.zip`.
+Listed in the production catalog as `kjvcpb`, downloaded from
+`bibles/English/kjvcpb/engkjvcpb_usfx.zip`.

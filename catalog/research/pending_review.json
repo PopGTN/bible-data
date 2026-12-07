@@ -7,7 +7,7 @@
       "id": "ebible_snapshot",
       "type": "catalog",
       "name": "eBible testing snapshot",
-      "sourcePath": "catalog/testing/ebible_list.json",
+      "sourcePath": "ebible_list.json",
       "rightsStatus": "unclear",
       "allowDownload": false,
       "allowBundling": false,
