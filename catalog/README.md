@@ -45,6 +45,18 @@ download metadata:
 - `licenseNotesPath`
   Path in this repo to the detailed review notes.
 
+## Language names
+
+- `languageName`: the language's English name. The app groups and filters
+  translations by it, so every translation in one language must use the same
+  value.
+- `nativeLanguageName`: the language's name in that language (`Deutsch`).
+- `languageNames`: the language's name in each app language, keyed by
+  locale code (`en`, `de`, `es`, `fr`, `zh`).
+
+The app's language picker shows `nativeLanguageName (languageNames[app
+language])`, e.g. `Deutsch (German)`, or one name when both match.
+
 ## Artifact formats
 
 `sqlite_gz` is a gzipped prebuilt database hosted on a GitHub Release (see the

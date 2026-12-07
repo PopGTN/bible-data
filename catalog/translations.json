@@ -8,6 +8,14 @@
       "name": "King James Version",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "Classic English Bible with both prebuilt SQLite and USFX source artifacts.",
       "enabled": true,
       "bundledByDefault": true,
@@ -50,6 +58,14 @@
       "name": "American Standard Version",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "American Standard Version (1901) from the eBible.org USFX edition.",
       "enabled": true,
       "bundledByDefault": false,
@@ -100,6 +116,14 @@
       "name": "World English Bible",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The World English Bible, a modern public-domain translation (eBible.org current edition).",
       "enabled": true,
       "bundledByDefault": false,
@@ -142,6 +166,14 @@
       "name": "American Standard Version, Byzantine Text",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible with Apocrypha, American Standard Version conformed to the Byzantine Text New Testament",
       "enabled": true,
       "bundledByDefault": false,
@@ -184,6 +216,14 @@
       "name": "Berean Standard Bible",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible in English: Berean Standard Bible",
       "enabled": true,
       "bundledByDefault": false,
@@ -226,6 +266,14 @@
       "name": "Bible in Basic English",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Bible in Basic English",
       "enabled": true,
       "bundledByDefault": false,
@@ -268,6 +316,14 @@
       "name": "Brenton English Septuagint",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "Translation of the Greek Septuagint into English by Sir Lancelot Charles Lee Brenton",
       "enabled": true,
       "bundledByDefault": false,
@@ -310,6 +366,14 @@
       "name": "Darby Translation",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Scriptures, a New Translation from the Original Languages by J. N. Darby",
       "enabled": true,
       "bundledByDefault": false,
@@ -352,6 +416,14 @@
       "name": "Douay-Rheims Bible (1899)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate",
       "enabled": true,
       "bundledByDefault": false,
@@ -394,6 +466,14 @@
       "name": "Geneva Bible (1599)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Geneva Bible in Old English of 1599",
       "enabled": true,
       "bundledByDefault": false,
@@ -436,6 +516,14 @@
       "name": "JPS Tanakh (1917)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Jewish Bible (Old Testament) in English, published by the Jewish Publication Society in 1917",
       "enabled": true,
       "bundledByDefault": false,
@@ -478,6 +566,14 @@
       "name": "KJV Cambridge Paragraph Bible",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The King James Version or Authorized Version of the Holy Bible, Cambridge Paragraph Bible edition",
       "enabled": true,
       "bundledByDefault": false,
@@ -520,6 +616,14 @@
       "name": "King James Version with Apocrypha",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The King James Version or Authorized Version of the Holy Bible, using the standardized text of 1769, with Apocrypha/Deuterocanon",
       "enabled": true,
       "bundledByDefault": false,
@@ -562,6 +666,14 @@
       "name": "LXX2012 Septuagint (American English)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Septuagint with Apocrypha, translated from Greek to English by Sir Lancelot C. L. Brenton and published in 1885, with some language updates (American English)",
       "enabled": true,
       "bundledByDefault": false,
@@ -604,6 +716,14 @@
       "name": "LXX2012 Septuagint (British English)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Septuagint with Apocrypha, translated from Greek to English by Sir Lancelot C. L. Brenton and published in 1885, with some language updates (British/International English)",
       "enabled": true,
       "bundledByDefault": false,
@@ -646,6 +766,14 @@
       "name": "Leeser Tanakh",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Isaac Leeser Tanakh (Jewish Bible)",
       "enabled": true,
       "bundledByDefault": false,
@@ -688,6 +816,14 @@
       "name": "Majority Standard Bible",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible in English, Majority Standard Bible",
       "enabled": true,
       "bundledByDefault": false,
@@ -730,6 +866,14 @@
       "name": "Masoretic English Tanakh",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Tanakh (Law, Prophets, and Writings) of the Holy Bible in English, conformed to the Masoretic Text.",
       "enabled": true,
       "bundledByDefault": false,
@@ -772,6 +916,14 @@
       "name": "Noyes Bible (1869)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible, translated into English by George Noyes (1869)",
       "enabled": true,
       "bundledByDefault": false,
@@ -814,6 +966,14 @@
       "name": "Open English Bible (Commonwealth spelling)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible, Open English Bible translation, with Commonwealth spelling",
       "enabled": true,
       "bundledByDefault": false,
@@ -856,6 +1016,14 @@
       "name": "Open English Bible (US spelling)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible, Open English Bible translation, U. S. spelling edition",
       "enabled": true,
       "bundledByDefault": false,
@@ -898,6 +1066,14 @@
       "name": "Revised Version (1895)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Revised Version of the Holy Bible (1895) with Apocrypha",
       "enabled": true,
       "bundledByDefault": false,
@@ -940,6 +1116,14 @@
       "name": "Targum Onkelos (Etheridge)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Targums of Onkelos and Jonathan Ben Uzziel On the Pentateuch With The Fragments of the Jerusalem Targum From the Chaldee by J. W. Etheridge, M.A. First Published 1862-65.",
       "enabled": true,
       "bundledByDefault": false,
@@ -982,6 +1166,14 @@
       "name": "Tyndale New Testament (1534)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Tyndale New Testament (1534)",
       "enabled": true,
       "bundledByDefault": false,
@@ -1024,6 +1216,14 @@
       "name": "Updated Brenton English Septuagint",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "Spelling and formatting update of the Brenton English Septuagint with Apocrypha",
       "enabled": true,
       "bundledByDefault": false,
@@ -1066,6 +1266,14 @@
       "name": "Webster Bible (1833)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible, Containing the Old and New Testaments, in the Common Version, with Amendments of the language by Noah Webster, LL.D.",
       "enabled": true,
       "bundledByDefault": false,
@@ -1108,6 +1316,14 @@
       "name": "World English Bible Updated",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The Holy Bible in English, World English Bible Updated translation. This edition in American English uses \"LORD\" or \"GOD\" (all caps) for God's Proper Name in the Old Testament. It is otherwise identical to the Classic edition.",
       "enabled": true,
       "bundledByDefault": false,
@@ -1150,6 +1366,14 @@
       "name": "World English Bible, British Edition",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The World English Bible British Edition is a Public Domain translation of the Holy Bible into contemporary British/International English. This edition only contains the 66 books of the Old and New Testament..",
       "enabled": true,
       "bundledByDefault": false,
@@ -1192,6 +1416,14 @@
       "name": "World English Bible, British Edition with Deuterocanon",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The World English Bible British Edition is a Public Domain translation of the Holy Bible into contemporary British/International English. Includes Apocrypha/Deuterocanon.",
       "enabled": true,
       "bundledByDefault": false,
@@ -1234,6 +1466,14 @@
       "name": "World English Bible, Catholic Edition",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The World English Bible with Catholic Book Order. This is a subset of the World English Bible Updated edition. Esther and Daniel include the sections translated from the Greek Septuagint that are not in the traditional Hebrew text. All other books are the same as in the World English Bible Updated edition.",
       "enabled": true,
       "bundledByDefault": false,
@@ -1276,6 +1516,14 @@
       "name": "World Messianic Bible",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The World Messianic Bible is a Public Domain translation of the Holy Bible into modern English as spoken among Messianic Jews. It has also been called the World English Bible: Messianic Edition and the Hebrew Names Version.",
       "enabled": true,
       "bundledByDefault": false,
@@ -1318,6 +1566,14 @@
       "name": "World Messianic Bible, British Edition",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "The World Messianic Bible British Edition is a Public Domain translation of the Holy Bible into modern English as spoken among Messianic Jews outside of the United States of America. This translation is also known as the World English Bible: British Messianic Edition.",
       "enabled": true,
       "bundledByDefault": false,
@@ -1360,6 +1616,14 @@
       "name": "Wycliffe Bible (Pentateuch and Gospels)",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "This is the Pentateuch and Gospels from The Holy Bible, containing the Old and New Testaments, with the apocryphal books, in the earliest English version made from the latin Vulgate by John Wycliffe and his followers. c.1395",
       "enabled": true,
       "bundledByDefault": false,
@@ -1402,6 +1666,14 @@
       "name": "Young's Literal Translation",
       "language": "en",
       "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageNames": {
+        "en": "English",
+        "de": "Englisch",
+        "es": "inglés",
+        "fr": "anglais",
+        "zh": "英语"
+      },
       "description": "Young's Literal Translation of the Holy Bible",
       "enabled": true,
       "bundledByDefault": false,
@@ -1444,6 +1716,14 @@
       "name": "Brenton Greek Septuagint",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "The Greek Septuagint with Apocrypha, compiled by Sir Lancelot C. L. Brenton",
       "enabled": true,
       "bundledByDefault": false,
@@ -1486,6 +1766,14 @@
       "name": "Byzantine Greek New Testament (1904)",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "1904 Patriarchal Greek New Testament with 20 correcctions from later editions",
       "enabled": true,
       "bundledByDefault": false,
@@ -1528,6 +1816,14 @@
       "name": "Robinson-Pierpont Majority Text",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "The Greek New Testament according to the Byzantine Text form. Robinson-Pierpont 2018 edition",
       "enabled": true,
       "bundledByDefault": false,
@@ -1570,6 +1866,14 @@
       "name": "Septuagint (Greek)",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "The Old Testament in Ancient Greek, Septuagint translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -1612,6 +1916,14 @@
       "name": "Solid Rock Greek New Testament",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "Solid Rock Greek New Testament, Scholar's Edition",
       "enabled": true,
       "bundledByDefault": false,
@@ -1654,6 +1966,14 @@
       "name": "Text-Critical Greek New Testament",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "The New Testament in Ancient Greek with critical text notes",
       "enabled": true,
       "bundledByDefault": false,
@@ -1696,6 +2016,14 @@
       "name": "Textus Receptus",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "The Greek Textus Receptus New Testament with manuscript annotations by Adam Boyd",
       "enabled": true,
       "bundledByDefault": false,
@@ -1738,6 +2066,14 @@
       "name": "Tischendorf Greek New Testament",
       "language": "grc",
       "languageName": "Ancient Greek",
+      "nativeLanguageName": "Ἑλληνική",
+      "languageNames": {
+        "en": "Ancient Greek",
+        "de": "Altgriechisch",
+        "es": "griego antiguo",
+        "fr": "grec ancien",
+        "zh": "古希腊语"
+      },
       "description": "The New Testament in Koine Greek, based on Tischendorf's 8th edition",
       "enabled": true,
       "bundledByDefault": false,
@@ -1780,6 +2116,14 @@
       "name": "Arabic Van Dyck Bible",
       "language": "arb",
       "languageName": "Arabic",
+      "nativeLanguageName": "العربية",
+      "languageNames": {
+        "en": "Arabic",
+        "de": "Arabisch",
+        "es": "árabe",
+        "fr": "arabe",
+        "zh": "阿拉伯语"
+      },
       "description": "Arabic Van Dyck translation of the Holy Bible",
       "enabled": true,
       "bundledByDefault": false,
@@ -1822,6 +2166,14 @@
       "name": "Arapaho Gospel of Luke",
       "language": "arp",
       "languageName": "Arapaho",
+      "nativeLanguageName": "Hinónoʼeitíít",
+      "languageNames": {
+        "en": "Arapaho",
+        "de": "Arapaho",
+        "es": "arapaho",
+        "fr": "arapaho",
+        "zh": "阿拉帕霍语"
+      },
       "description": "The Gospel According to Luke in the Arapaho Language of the United States of America",
       "enabled": true,
       "bundledByDefault": false,
@@ -1864,6 +2216,14 @@
       "name": "Awabakal Gospel of Luke",
       "language": "awk",
       "languageName": "Awabakal",
+      "nativeLanguageName": "Awabakal",
+      "languageNames": {
+        "en": "Awabakal",
+        "de": "Awabakal",
+        "es": "awabakal",
+        "fr": "awabakal",
+        "zh": "阿瓦巴卡尔语"
+      },
       "description": "The Gospel According to Luke in the Awabakal language of Australia",
       "enabled": true,
       "bundledByDefault": false,
@@ -1906,6 +2266,14 @@
       "name": "Beaver Gospel of Mark",
       "language": "bea",
       "languageName": "Beaver",
+      "nativeLanguageName": "Dane-zaa",
+      "languageNames": {
+        "en": "Beaver",
+        "de": "Beaver",
+        "es": "beaver",
+        "fr": "castor",
+        "zh": "比弗语"
+      },
       "description": "The Gospel According to Mark in the Beaver language of Canada",
       "enabled": true,
       "bundledByDefault": false,
@@ -1948,6 +2316,14 @@
       "name": "Blackfoot Gospel of Matthew",
       "language": "bla",
       "languageName": "Blackfoot",
+      "nativeLanguageName": "Siksiká",
+      "languageNames": {
+        "en": "Blackfoot",
+        "de": "Blackfoot",
+        "es": "pies negros",
+        "fr": "pied-noir",
+        "zh": "黑脚语"
+      },
       "description": "The Gospel According to St. Matthew in the Blackfoot language of Canada",
       "enabled": true,
       "bundledByDefault": false,
@@ -1990,6 +2366,14 @@
       "name": "Breton Gospels (1827)",
       "language": "bre",
       "languageName": "Breton",
+      "nativeLanguageName": "Brezhoneg",
+      "languageNames": {
+        "en": "Breton",
+        "de": "Bretonisch",
+        "es": "bretón",
+        "fr": "breton",
+        "zh": "布列塔尼语"
+      },
       "description": "The Gospels in the Breton language of France, 1827 edition",
       "enabled": true,
       "bundledByDefault": false,
@@ -2032,6 +2416,14 @@
       "name": "Judson Burmese Bible",
       "language": "mya",
       "languageName": "Burmese",
+      "nativeLanguageName": "မြန်မာဘာသာ",
+      "languageNames": {
+        "en": "Burmese",
+        "de": "Birmanisch",
+        "es": "birmano",
+        "fr": "birman",
+        "zh": "缅甸语"
+      },
       "description": "The Holy Bible in the Burmese language of Myanmar, Judson version of 1840",
       "enabled": true,
       "bundledByDefault": false,
@@ -2074,6 +2466,14 @@
       "name": "Chamorro Gospels, Acts and Psalms",
       "language": "cha",
       "languageName": "Chamorro",
+      "nativeLanguageName": "Finuʼ Chamoru",
+      "languageNames": {
+        "en": "Chamorro",
+        "de": "Chamorro",
+        "es": "chamorro",
+        "fr": "chamorro",
+        "zh": "查莫罗语"
+      },
       "description": "The four Gospels, Acts, and Psalms in the Chamorro language of Guam and Northern Marianas Islands territories of the United States of America",
       "enabled": true,
       "bundledByDefault": false,
@@ -2116,6 +2516,14 @@
       "name": "Asang Khongca Bible",
       "language": "cek",
       "languageName": "Chin Eastern Khumi",
+      "nativeLanguageName": "Khumi",
+      "languageNames": {
+        "en": "Eastern Khumi Chin",
+        "de": "Ost-Khumi-Chin",
+        "es": "chin khumi oriental",
+        "fr": "chin khumi oriental",
+        "zh": "东库米钦语"
+      },
       "description": "The Holy Bible in the Asang Khongca language of Mynmar",
       "enabled": true,
       "bundledByDefault": false,
@@ -2158,6 +2566,14 @@
       "name": "Matupi Chin Standard Bible",
       "language": "hlt",
       "languageName": "Chin Matu",
+      "nativeLanguageName": "Matu",
+      "languageNames": {
+        "en": "Matu Chin",
+        "de": "Matu-Chin",
+        "es": "chin matu",
+        "fr": "chin matu",
+        "zh": "马图钦语"
+      },
       "description": "The Holy Bible in the Matupi Chin language of Mynmar with Strong's numbers",
       "enabled": true,
       "bundledByDefault": false,
@@ -2200,6 +2616,14 @@
       "name": "Chinese Union Version (Simplified)",
       "language": "cmn",
       "languageName": "Chinese",
+      "nativeLanguageName": "中文",
+      "languageNames": {
+        "en": "Chinese",
+        "de": "Chinesisch",
+        "es": "chino",
+        "fr": "chinois",
+        "zh": "中文"
+      },
       "description": "Chinese Union Version (simplified)",
       "enabled": true,
       "bundledByDefault": false,
@@ -2242,6 +2666,14 @@
       "name": "Chinese Union Version (Traditional)",
       "language": "cmn",
       "languageName": "Chinese",
+      "nativeLanguageName": "中文",
+      "languageNames": {
+        "en": "Chinese",
+        "de": "Chinesisch",
+        "es": "chino",
+        "fr": "chinois",
+        "zh": "中文"
+      },
       "description": "Chinese Union Version (traditional)",
       "enabled": true,
       "bundledByDefault": false,
@@ -2284,6 +2716,14 @@
       "name": "World Chinese Bible",
       "language": "cmn",
       "languageName": "Chinese",
+      "nativeLanguageName": "中文",
+      "languageNames": {
+        "en": "Chinese",
+        "de": "Chinesisch",
+        "es": "chino",
+        "fr": "chinois",
+        "zh": "中文"
+      },
       "description": "World Chinese Bible",
       "enabled": true,
       "bundledByDefault": false,
@@ -2326,6 +2766,14 @@
       "name": "Coptic Bohairic New Testament",
       "language": "cop",
       "languageName": "Coptic",
+      "nativeLanguageName": "ⲙⲉⲧⲣⲉⲙⲛ̀ⲭⲏⲙⲓ",
+      "languageNames": {
+        "en": "Coptic",
+        "de": "Koptisch",
+        "es": "copto",
+        "fr": "copte",
+        "zh": "科普特语"
+      },
       "description": "The New Testament in the Boharic (Northern) dialect of the Coptic language of Egypt",
       "enabled": true,
       "bundledByDefault": false,
@@ -2368,6 +2816,14 @@
       "name": "Coptic New Testament",
       "language": "cop",
       "languageName": "Coptic",
+      "nativeLanguageName": "ⲙⲉⲧⲣⲉⲙⲛ̀ⲭⲏⲙⲓ",
+      "languageNames": {
+        "en": "Coptic",
+        "de": "Koptisch",
+        "es": "copto",
+        "fr": "copte",
+        "zh": "科普特语"
+      },
       "description": "The New Testament in the Coptic language of Egypt",
       "enabled": true,
       "bundledByDefault": false,
@@ -2410,6 +2866,14 @@
       "name": "Croatian Bible (Šarić)",
       "language": "hrv",
       "languageName": "Croatian",
+      "nativeLanguageName": "Hrvatski",
+      "languageNames": {
+        "en": "Croatian",
+        "de": "Kroatisch",
+        "es": "croata",
+        "fr": "croate",
+        "zh": "克罗地亚语"
+      },
       "description": "The Holy Bible in the Croatian language, translated by Ivan Šarić Sarajevo",
       "enabled": true,
       "bundledByDefault": false,
@@ -2452,6 +2916,14 @@
       "name": "Czech Kralice Bible (1613)",
       "language": "ces",
       "languageName": "Czech",
+      "nativeLanguageName": "Čeština",
+      "languageNames": {
+        "en": "Czech",
+        "de": "Tschechisch",
+        "es": "checo",
+        "fr": "tchèque",
+        "zh": "捷克语"
+      },
       "description": "The Holy Bible in the Czech language from the last Kralická edition of 1613.",
       "enabled": true,
       "bundledByDefault": false,
@@ -2494,6 +2966,14 @@
       "name": "Dieri New Testament",
       "language": "dif",
       "languageName": "Dieri",
+      "nativeLanguageName": "Diyari",
+      "languageNames": {
+        "en": "Dieri",
+        "de": "Dieri",
+        "es": "dieri",
+        "fr": "dieri",
+        "zh": "迪耶里语"
+      },
       "description": "The New Testament in the Dieri language of Australia",
       "enabled": true,
       "bundledByDefault": false,
@@ -2536,6 +3016,14 @@
       "name": "Dutch Bible (1917)",
       "language": "nld",
       "languageName": "Dutch",
+      "nativeLanguageName": "Nederlands",
+      "languageNames": {
+        "en": "Dutch",
+        "de": "Niederländisch",
+        "es": "neerlandés",
+        "fr": "néerlandais",
+        "zh": "荷兰语"
+      },
       "description": "The Holy Bible in Dutch, 1917",
       "enabled": true,
       "bundledByDefault": false,
@@ -2578,6 +3066,14 @@
       "name": "Dutch OpenVertaling",
       "language": "nld",
       "languageName": "Dutch",
+      "nativeLanguageName": "Nederlands",
+      "languageNames": {
+        "en": "Dutch",
+        "de": "Niederländisch",
+        "es": "neerlandés",
+        "fr": "néerlandais",
+        "zh": "荷兰语"
+      },
       "description": "The Holy Bible in Dutch,  OpenVertaling translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -2620,6 +3116,14 @@
       "name": "Dutch OpenWoord",
       "language": "nld",
       "languageName": "Dutch",
+      "nativeLanguageName": "Nederlands",
+      "languageNames": {
+        "en": "Dutch",
+        "de": "Niederländisch",
+        "es": "neerlandés",
+        "fr": "néerlandais",
+        "zh": "荷兰语"
+      },
       "description": "The Holy Bible in Dutch, OpenWoord translation (a paraphrase of the Statenvertaling)",
       "enabled": true,
       "bundledByDefault": false,
@@ -2662,6 +3166,14 @@
       "name": "Dutch Petrus Canisius Bible (1939)",
       "language": "nld",
       "languageName": "Dutch",
+      "nativeLanguageName": "Nederlands",
+      "languageNames": {
+        "en": "Dutch",
+        "de": "Niederländisch",
+        "es": "neerlandés",
+        "fr": "néerlandais",
+        "zh": "荷兰语"
+      },
       "description": "The Holy Bible in Dutch, Petrus Canisius translation, 1939",
       "enabled": true,
       "bundledByDefault": false,
@@ -2704,6 +3216,14 @@
       "name": "Esperanto Bible (1910)",
       "language": "epo",
       "languageName": "Esperanto",
+      "nativeLanguageName": "Esperanto",
+      "languageNames": {
+        "en": "Esperanto",
+        "de": "Esperanto",
+        "es": "esperanto",
+        "fr": "espéranto",
+        "zh": "世界语"
+      },
       "description": "The Holy Bible in Esperanto (1910)",
       "enabled": true,
       "bundledByDefault": false,
@@ -2746,6 +3266,14 @@
       "name": "Darby Bible (French)",
       "language": "fra",
       "languageName": "French",
+      "nativeLanguageName": "Français",
+      "languageNames": {
+        "en": "French",
+        "de": "Französisch",
+        "es": "francés",
+        "fr": "français",
+        "zh": "法语"
+      },
       "description": "French: Bible J.N. Darby",
       "enabled": true,
       "bundledByDefault": false,
@@ -2788,6 +3316,14 @@
       "name": "Louis Segond Bible (1910)",
       "language": "fra",
       "languageName": "French",
+      "nativeLanguageName": "Français",
+      "languageNames": {
+        "en": "French",
+        "de": "Französisch",
+        "es": "francés",
+        "fr": "français",
+        "zh": "法语"
+      },
       "description": "The Holy Bible in French, Louis Segond version of 1910",
       "enabled": true,
       "bundledByDefault": false,
@@ -2830,6 +3366,14 @@
       "name": "Ostervald Bible",
       "language": "fra",
       "languageName": "French",
+      "nativeLanguageName": "Français",
+      "languageNames": {
+        "en": "French",
+        "de": "Französisch",
+        "es": "francés",
+        "fr": "français",
+        "zh": "法语"
+      },
       "description": "The Holy Bible in French, Ostervald",
       "enabled": true,
       "bundledByDefault": false,
@@ -2872,6 +3416,14 @@
       "name": "Sainte Bible Libre pour le monde",
       "language": "fra",
       "languageName": "French",
+      "nativeLanguageName": "Français",
+      "languageNames": {
+        "en": "French",
+        "de": "Französisch",
+        "es": "francés",
+        "fr": "français",
+        "zh": "法语"
+      },
       "description": "The Holy Bible in French, Sainte Bible Libre pour le monde translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -2914,6 +3466,14 @@
       "name": "Luther Bible (1912)",
       "language": "deu",
       "languageName": "German",
+      "nativeLanguageName": "Deutsch",
+      "languageNames": {
+        "en": "German",
+        "de": "Deutsch",
+        "es": "alemán",
+        "fr": "allemand",
+        "zh": "德语"
+      },
       "description": "The Holy Bible in German, Luther 1912",
       "enabled": true,
       "bundledByDefault": false,
@@ -2956,6 +3516,14 @@
       "name": "Textbibel (Kautzsch-Weizsäcker, 1906)",
       "language": "deu",
       "languageName": "German",
+      "nativeLanguageName": "Deutsch",
+      "languageNames": {
+        "en": "German",
+        "de": "Deutsch",
+        "es": "alemán",
+        "fr": "allemand",
+        "zh": "德语"
+      },
       "description": "The Holy Bible in German, translation by Kautzsch und Weizsäcker 1906",
       "enabled": true,
       "bundledByDefault": false,
@@ -2998,6 +3566,14 @@
       "name": "Unrevised Elberfelder Bible (1905)",
       "language": "deu",
       "languageName": "German",
+      "nativeLanguageName": "Deutsch",
+      "languageNames": {
+        "en": "German",
+        "de": "Deutsch",
+        "es": "alemán",
+        "fr": "allemand",
+        "zh": "德语"
+      },
       "description": "The Holy Bible in German, Unrevised Elberfelder 1905",
       "enabled": true,
       "bundledByDefault": false,
@@ -3040,6 +3616,14 @@
       "name": "Guugu Yimidhirr Matthew (sample)",
       "language": "kky",
       "languageName": "Guugu Yimidhirr",
+      "nativeLanguageName": "Guugu Yimidhirr",
+      "languageNames": {
+        "en": "Guugu Yimidhirr",
+        "de": "Guugu Yimidhirr",
+        "es": "guugu yimidhirr",
+        "fr": "guugu yimidhirr",
+        "zh": "古古伊米德希尔语"
+      },
       "description": "9 verses of the Gospel According to Matthew in the Gugu Yimidhirr language of Australia",
       "enabled": true,
       "bundledByDefault": false,
@@ -3082,6 +3666,14 @@
       "name": "Haitian Creole Bible (1985)",
       "language": "hat",
       "languageName": "Haitian Creole",
+      "nativeLanguageName": "Kreyòl ayisyen",
+      "languageNames": {
+        "en": "Haitian Creole",
+        "de": "Haitianisch",
+        "es": "criollo haitiano",
+        "fr": "créole haïtien",
+        "zh": "海地克里奥尔语"
+      },
       "description": "The Holy Bible in Haitian Creole",
       "enabled": true,
       "bundledByDefault": false,
@@ -3124,6 +3716,14 @@
       "name": "Hawaiian Bible (1868)",
       "language": "haw",
       "languageName": "Hawaiian",
+      "nativeLanguageName": "ʻŌlelo Hawaiʻi",
+      "languageNames": {
+        "en": "Hawaiian",
+        "de": "Hawaiisch",
+        "es": "hawaiano",
+        "fr": "hawaïen",
+        "zh": "夏威夷语"
+      },
       "description": "The Holy Bible in the Hawaiian language of the United States, 1868 revision",
       "enabled": true,
       "bundledByDefault": false,
@@ -3166,6 +3766,14 @@
       "name": "Hebrew Masoretic Old Testament",
       "language": "hbo",
       "languageName": "Hebrew",
+      "nativeLanguageName": "עברית",
+      "languageNames": {
+        "en": "Hebrew",
+        "de": "Hebräisch",
+        "es": "hebreo",
+        "fr": "hébreu",
+        "zh": "希伯来语"
+      },
       "description": "The Old Testament in ancient Hebrew, following the Masoretic Text",
       "enabled": true,
       "bundledByDefault": false,
@@ -3208,6 +3816,14 @@
       "name": "Modern Hebrew Bible",
       "language": "heb",
       "languageName": "Hebrew",
+      "nativeLanguageName": "עברית",
+      "languageNames": {
+        "en": "Hebrew",
+        "de": "Hebräisch",
+        "es": "hebreo",
+        "fr": "hébreu",
+        "zh": "希伯来语"
+      },
       "description": "The Holy Bible in Modern Hebrew",
       "enabled": true,
       "bundledByDefault": false,
@@ -3250,6 +3866,14 @@
       "name": "Salkinson-Ginsburg Hebrew New Testament",
       "language": "heb",
       "languageName": "Hebrew",
+      "nativeLanguageName": "עברית",
+      "languageNames": {
+        "en": "Hebrew",
+        "de": "Hebräisch",
+        "es": "hebreo",
+        "fr": "hébreu",
+        "zh": "希伯来语"
+      },
       "description": "The New Testament in Modern Hebrew, translated by Salkinson and Ginsberg",
       "enabled": true,
       "bundledByDefault": false,
@@ -3292,6 +3916,14 @@
       "name": "Westminster Leningrad Codex",
       "language": "heb",
       "languageName": "Hebrew",
+      "nativeLanguageName": "עברית",
+      "languageNames": {
+        "en": "Hebrew",
+        "de": "Hebräisch",
+        "es": "hebreo",
+        "fr": "hébreu",
+        "zh": "希伯来语"
+      },
       "description": "Hebrew: Westminster Leningrad Codex from the Westminster Hebrew Institute, Philadelphia",
       "enabled": true,
       "bundledByDefault": false,
@@ -3334,6 +3966,14 @@
       "name": "Diodati Bible (1885)",
       "language": "ita",
       "languageName": "Italian",
+      "nativeLanguageName": "Italiano",
+      "languageNames": {
+        "en": "Italian",
+        "de": "Italienisch",
+        "es": "italiano",
+        "fr": "italien",
+        "zh": "意大利语"
+      },
       "description": "The Holy Bible in Italian, translated by Giovanni Diodati in 1641 and revised in 1821",
       "enabled": true,
       "bundledByDefault": false,
@@ -3376,6 +4016,14 @@
       "name": "Italian Freedom Bible",
       "language": "ita",
       "languageName": "Italian",
+      "nativeLanguageName": "Italiano",
+      "languageNames": {
+        "en": "Italian",
+        "de": "Italienisch",
+        "es": "italiano",
+        "fr": "italien",
+        "zh": "意大利语"
+      },
       "description": "The Holy Bible in Italian, Freedom Bible Translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -3418,6 +4066,14 @@
       "name": "Riveduta Bible (1927)",
       "language": "ita",
       "languageName": "Italian",
+      "nativeLanguageName": "Italiano",
+      "languageNames": {
+        "en": "Italian",
+        "de": "Italienisch",
+        "es": "italiano",
+        "fr": "italien",
+        "zh": "意大利语"
+      },
       "description": "The Holy Bible in Italian, Riveduta 1927",
       "enabled": true,
       "bundledByDefault": false,
@@ -3460,6 +4116,14 @@
       "name": "Japanese Freedom Bible",
       "language": "jpn",
       "languageName": "Japanese",
+      "nativeLanguageName": "日本語",
+      "languageNames": {
+        "en": "Japanese",
+        "de": "Japanisch",
+        "es": "japonés",
+        "fr": "japonais",
+        "zh": "日语"
+      },
       "description": "The Holy Bible in the Japanese Language, Freedom Bible translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -3502,6 +4166,14 @@
       "name": "New Japanese New Testament (1965)",
       "language": "jpn",
       "languageName": "Japanese",
+      "nativeLanguageName": "日本語",
+      "languageNames": {
+        "en": "Japanese",
+        "de": "Japanisch",
+        "es": "japonés",
+        "fr": "japonais",
+        "zh": "日语"
+      },
       "description": "The New Testament in Japanese, 1965 Shinkaiyaku seisho (New Japanese Bible) translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -3544,6 +4216,14 @@
       "name": "Korean Bible (1910)",
       "language": "kor",
       "languageName": "Korean",
+      "nativeLanguageName": "한국어",
+      "languageNames": {
+        "en": "Korean",
+        "de": "Koreanisch",
+        "es": "coreano",
+        "fr": "coréen",
+        "zh": "韩语"
+      },
       "description": "The Holy Bible in Korean, 1910 translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -3586,6 +4266,14 @@
       "name": "Kosraean Bible",
       "language": "kos",
       "languageName": "Kosraean",
+      "nativeLanguageName": "Kosrae",
+      "languageNames": {
+        "en": "Kosraean",
+        "de": "Kosraeanisch",
+        "es": "kosraeano",
+        "fr": "kosraéen",
+        "zh": "科斯雷语"
+      },
       "description": "The Holy Bible in the Kosraean language of the Federated States of Micronesia",
       "enabled": true,
       "bundledByDefault": false,
@@ -3628,6 +4316,14 @@
       "name": "Clementine Vulgate (1598)",
       "language": "lat",
       "languageName": "Latin",
+      "nativeLanguageName": "Latina",
+      "languageNames": {
+        "en": "Latin",
+        "de": "Latein",
+        "es": "latín",
+        "fr": "latin",
+        "zh": "拉丁语"
+      },
       "description": "Clementine Vulgate of 1598 with Glossa Ordinaria Migne edition 1880 in Latin",
       "enabled": true,
       "bundledByDefault": false,
@@ -3670,6 +4366,14 @@
       "name": "Meriam Mir Gospels (1902)",
       "language": "ulk",
       "languageName": "Meriam",
+      "nativeLanguageName": "Meriam Mir",
+      "languageNames": {
+        "en": "Meriam",
+        "de": "Meriam",
+        "es": "meriam",
+        "fr": "meriam",
+        "zh": "梅里亚姆语"
+      },
       "description": "The Four Gospels in the Murray Island or Mer Language of Australia",
       "enabled": true,
       "bundledByDefault": false,
@@ -3712,6 +4416,14 @@
       "name": "Ngarrindjeri Scripture Extracts",
       "language": "nay",
       "languageName": "Ngarrindjeri",
+      "nativeLanguageName": "Ngarrindjeri",
+      "languageNames": {
+        "en": "Ngarrindjeri",
+        "de": "Ngarrindjeri",
+        "es": "ngarrindjeri",
+        "fr": "ngarrindjeri",
+        "zh": "恩加林杰里语"
+      },
       "description": "Extracts from the Holy Bible in the Narriyeri language of Australia",
       "enabled": true,
       "bundledByDefault": false,
@@ -3754,6 +4466,14 @@
       "name": "Persian Old Version Bible",
       "language": "pes",
       "languageName": "Persian",
+      "nativeLanguageName": "فارسی",
+      "languageNames": {
+        "en": "Persian",
+        "de": "Persisch",
+        "es": "persa",
+        "fr": "persan",
+        "zh": "波斯语"
+      },
       "description": "The Old Persian Version of the Holy Bible in the Persian language of Iran",
       "enabled": true,
       "bundledByDefault": false,
@@ -3796,6 +4516,14 @@
       "name": "Pohnpeian New Testament and Psalms (new alphabet)",
       "language": "pon",
       "languageName": "Pohnpeian",
+      "nativeLanguageName": "Pohnpei",
+      "languageNames": {
+        "en": "Pohnpeian",
+        "de": "Pohnpeanisch",
+        "es": "pohnpeiano",
+        "fr": "pohnpei",
+        "zh": "波纳佩语"
+      },
       "description": "The New Testament and Psalms in the Pohnpeian language of the Federated States of Micronesia (old translation, but with new alphabet)",
       "enabled": true,
       "bundledByDefault": false,
@@ -3838,6 +4566,14 @@
       "name": "Pohnpeian New Testament and Psalms (old alphabet)",
       "language": "pon",
       "languageName": "Pohnpeian",
+      "nativeLanguageName": "Pohnpei",
+      "languageNames": {
+        "en": "Pohnpeian",
+        "de": "Pohnpeanisch",
+        "es": "pohnpeiano",
+        "fr": "pohnpei",
+        "zh": "波纳佩语"
+      },
       "description": "The New Testament and Psalms in the Pohnpeian language of the Federated States of Micronesia (old translation, using old alphabet)",
       "enabled": true,
       "bundledByDefault": false,
@@ -3880,6 +4616,14 @@
       "name": "Bíblia Portuguesa Mundial",
       "language": "por",
       "languageName": "Portuguese",
+      "nativeLanguageName": "Português",
+      "languageNames": {
+        "en": "Portuguese",
+        "de": "Portugiesisch",
+        "es": "portugués",
+        "fr": "portugais",
+        "zh": "葡萄牙语"
+      },
       "description": "The Holy Bible in Portuguese, Brazilian dialect, Bíblia Portuguesa Mundial translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -3922,6 +4666,14 @@
       "name": "Cornilescu Bible (1924, Cyrillic)",
       "language": "ron",
       "languageName": "Romanian",
+      "nativeLanguageName": "Română",
+      "languageNames": {
+        "en": "Romanian",
+        "de": "Rumänisch",
+        "es": "rumano",
+        "fr": "roumain",
+        "zh": "罗马尼亚语"
+      },
       "description": "Romanian Bible by Dumitru Cornilescu 1924 in Cyrillic Script",
       "enabled": true,
       "bundledByDefault": false,
@@ -3964,6 +4716,14 @@
       "name": "Romanian Free Bible (New Testament)",
       "language": "ron",
       "languageName": "Romanian",
+      "nativeLanguageName": "Română",
+      "languageNames": {
+        "en": "Romanian",
+        "de": "Rumänisch",
+        "es": "rumano",
+        "fr": "roumain",
+        "zh": "罗马尼亚语"
+      },
       "description": "The New Testament in the Romanian Language, using Latin script, Biblia Liberă translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -4006,6 +4766,14 @@
       "name": "Russian Freedom Bible",
       "language": "rus",
       "languageName": "Russian",
+      "nativeLanguageName": "Русский",
+      "languageNames": {
+        "en": "Russian",
+        "de": "Russisch",
+        "es": "ruso",
+        "fr": "russe",
+        "zh": "俄语"
+      },
       "description": "The Holy Bible in Russian, Freedom Bible translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -4048,6 +4816,14 @@
       "name": "Russian Synodal Bible",
       "language": "rus",
       "languageName": "Russian",
+      "nativeLanguageName": "Русский",
+      "languageNames": {
+        "en": "Russian",
+        "de": "Russisch",
+        "es": "ruso",
+        "fr": "russe",
+        "zh": "俄语"
+      },
       "description": "Synodal Translation of the Holy Bible in Russian",
       "enabled": true,
       "bundledByDefault": false,
@@ -4090,6 +4866,14 @@
       "name": "Serbian Daničić-Karadžić Bible (Cyrillic)",
       "language": "srp",
       "languageName": "Serbian",
+      "nativeLanguageName": "Српски",
+      "languageNames": {
+        "en": "Serbian",
+        "de": "Serbisch",
+        "es": "serbio",
+        "fr": "serbe",
+        "zh": "塞尔维亚语"
+      },
       "description": "The Holy Bible in Serbian, Daničić-Karadžić translation, Cyrillic Alphabet",
       "enabled": true,
       "bundledByDefault": false,
@@ -4132,6 +4916,14 @@
       "name": "Serbian Daničić-Karadžić Bible (Latin)",
       "language": "srp",
       "languageName": "Serbian",
+      "nativeLanguageName": "Српски",
+      "languageNames": {
+        "en": "Serbian",
+        "de": "Serbisch",
+        "es": "serbio",
+        "fr": "serbe",
+        "zh": "塞尔维亚语"
+      },
       "description": "The Holy Bible in Serbian (Latin alphabet), translated by Vuk Karadžić and Đura Daničić",
       "enabled": true,
       "bundledByDefault": false,
@@ -4174,6 +4966,14 @@
       "name": "La Biblia en Español Sencillo",
       "language": "spa",
       "languageName": "Spanish",
+      "nativeLanguageName": "Español",
+      "languageNames": {
+        "en": "Spanish",
+        "de": "Spanisch",
+        "es": "español",
+        "fr": "espagnol",
+        "zh": "西班牙语"
+      },
       "description": "The Holy Bible in Simple Spanish, 2026",
       "enabled": true,
       "bundledByDefault": false,
@@ -4216,6 +5016,14 @@
       "name": "Reina-Valera (1909)",
       "language": "spa",
       "languageName": "Spanish",
+      "nativeLanguageName": "Español",
+      "languageNames": {
+        "en": "Spanish",
+        "de": "Spanisch",
+        "es": "español",
+        "fr": "espagnol",
+        "zh": "西班牙语"
+      },
       "description": "The Holy Bible in Spanish, Reina Valera translation of 1909",
       "enabled": true,
       "bundledByDefault": false,
@@ -4258,6 +5066,14 @@
       "name": "Santa Biblia Libre (Latin America)",
       "language": "spa",
       "languageName": "Spanish",
+      "nativeLanguageName": "Español",
+      "languageNames": {
+        "en": "Spanish",
+        "de": "Spanisch",
+        "es": "español",
+        "fr": "espagnol",
+        "zh": "西班牙语"
+      },
       "description": "The Holy Bible in the Latin American dialect of Spanish, Biblia libre Latinoamericano translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -4300,6 +5116,14 @@
       "name": "Santa Biblia Libre para el Mundo",
       "language": "spa",
       "languageName": "Spanish",
+      "nativeLanguageName": "Español",
+      "languageNames": {
+        "en": "Spanish",
+        "de": "Spanisch",
+        "es": "español",
+        "fr": "espagnol",
+        "zh": "西班牙语"
+      },
       "description": "The Holy Bible in Spanish, Santa Biblia libre para el mundo translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -4342,6 +5166,14 @@
       "name": "Swahili New Testament Portions (1850)",
       "language": "swh",
       "languageName": "Swahili",
+      "nativeLanguageName": "Kiswahili",
+      "languageNames": {
+        "en": "Swahili",
+        "de": "Suaheli",
+        "es": "suajili",
+        "fr": "swahili",
+        "zh": "斯瓦希里语"
+      },
       "description": "Portions of the New Testament in the Swahili Language of Kenya, Mozambique, Somalia, and Tanzania, translation by Dr. Johann Ludvig Krapf completed in 1850",
       "enabled": true,
       "bundledByDefault": false,
@@ -4384,6 +5216,14 @@
       "name": "Thai Freedom Bible",
       "language": "tha",
       "languageName": "Thai",
+      "nativeLanguageName": "ไทย",
+      "languageNames": {
+        "en": "Thai",
+        "de": "Thailändisch",
+        "es": "tailandés",
+        "fr": "thaï",
+        "zh": "泰语"
+      },
       "description": "The Holy Bible in Thai, Freedom Bible translation",
       "enabled": true,
       "bundledByDefault": false,
@@ -4426,6 +5266,14 @@
       "name": "Tongan Bible (Revised West Version)",
       "language": "ton",
       "languageName": "Tongan",
+      "nativeLanguageName": "Lea fakatonga",
+      "languageNames": {
+        "en": "Tongan",
+        "de": "Tongaisch",
+        "es": "tongano",
+        "fr": "tongien",
+        "zh": "汤加语"
+      },
       "description": "The Holy Bible in the Tongan language of Tonga, Revised West Version",
       "enabled": true,
       "bundledByDefault": false,
@@ -4468,6 +5316,14 @@
       "name": "South African Tswana (Gospel of Mark)",
       "language": "tsn",
       "languageName": "Tswana",
+      "nativeLanguageName": "Setswana",
+      "languageNames": {
+        "en": "Tswana",
+        "de": "Tswana",
+        "es": "setsuana",
+        "fr": "tswana",
+        "zh": "茨瓦纳语"
+      },
       "description": "The Holy Bible in the South African dialcet of the Tswana language.",
       "enabled": true,
       "bundledByDefault": false,
@@ -4510,6 +5366,14 @@
       "name": "Tswana Freedom Bible (Gospels)",
       "language": "tsn",
       "languageName": "Tswana",
+      "nativeLanguageName": "Setswana",
+      "languageNames": {
+        "en": "Tswana",
+        "de": "Tswana",
+        "es": "setsuana",
+        "fr": "tswana",
+        "zh": "茨瓦纳语"
+      },
       "description": "The Holy Bible in the Tswana language of Botswana",
       "enabled": true,
       "bundledByDefault": false,
@@ -4552,6 +5416,14 @@
       "name": "Ukrainian Bible (Kulish)",
       "language": "ukr",
       "languageName": "Ukrainian",
+      "nativeLanguageName": "Українська",
+      "languageNames": {
+        "en": "Ukrainian",
+        "de": "Ukrainisch",
+        "es": "ucraniano",
+        "fr": "ukrainien",
+        "zh": "乌克兰语"
+      },
       "description": "The Holy Bible in Ukrainian, translated by P. Kulish and I. Pulyu in 1905",
       "enabled": true,
       "bundledByDefault": false,
@@ -4594,6 +5466,14 @@
       "name": "Ukrainian Freedom Bible",
       "language": "ukr",
       "languageName": "Ukrainian",
+      "nativeLanguageName": "Українська",
+      "languageNames": {
+        "en": "Ukrainian",
+        "de": "Ukrainisch",
+        "es": "ucraniano",
+        "fr": "ukrainien",
+        "zh": "乌克兰语"
+      },
       "description": "The Holy Bible in Ukrainian, Freedom Bible updated from translation by P. Kulish and I. Pulyu",
       "enabled": true,
       "bundledByDefault": false,
@@ -4636,6 +5516,14 @@
       "name": "Vietnamese Bible (1923)",
       "language": "vie",
       "languageName": "Vietnamese",
+      "nativeLanguageName": "Tiếng Việt",
+      "languageNames": {
+        "en": "Vietnamese",
+        "de": "Vietnamesisch",
+        "es": "vietnamita",
+        "fr": "vietnamien",
+        "zh": "越南语"
+      },
       "description": "The Holy Bible in the Vietnamese language (1923)",
       "enabled": true,
       "bundledByDefault": false,
@@ -4678,6 +5566,14 @@
       "name": "Worrorra Gospels of Mark and Luke",
       "language": "wro",
       "languageName": "Worrorra",
+      "nativeLanguageName": "Worrorra",
+      "languageNames": {
+        "en": "Worrorra",
+        "de": "Worrorra",
+        "es": "worrorra",
+        "fr": "worrorra",
+        "zh": "沃罗拉语"
+      },
       "description": "The Gospels According to Mark and Luke in the Worrorra language of Australia",
       "enabled": true,
       "bundledByDefault": false,
